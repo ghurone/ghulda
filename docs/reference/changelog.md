@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.2 (2026-12-14)
+
+- Requires Python 3.11 or later. Python 3.10 reached its end of life on
+  2026-10-01; on it, pip keeps installing 3.0.1.
+- Tested on Python 3.11 to 3.15.
+
 ## 3.0.1 (2026-12-14)
 
 ### Fixed

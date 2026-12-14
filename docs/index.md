@@ -33,7 +33,7 @@ pip install "ghulda[spacy]"            # adds spaCy, for the Tokenizer
 python -m spacy download pt_core_news_lg
 ```
 
-GhuLDA needs Python 3.10 or newer.
+GhuLDA needs Python 3.11 or newer.
 
 ## Ten lines
 
