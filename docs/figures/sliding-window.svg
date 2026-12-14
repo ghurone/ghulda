@@ -1,0 +1,56 @@
+<svg class="gf" viewBox="0 0 842.7199999999999 366" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Sliding windows of 10 words</title>
+<desc>The 16 words of text 110 after tokenisation, with the 7 windows of 10 words that slide over it one word at a time. school appears in 2 windows, teacher in 5, and both in 2. Windows of 70 or 110 words cover the whole text at once.</desc>
+<text x="20.0" y="22.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">Text 110 after tokenisation (16 words)</text>
+<rect x="78.0" y="34.0" width="33.5" height="26.0" rx="4" class="card"/>
+<text x="94.8" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">city</text>
+<rect x="113.5" y="34.0" width="45.3" height="26.0" rx="4" class="card-hi"/>
+<text x="136.2" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">school</text>
+<rect x="160.8" y="34.0" width="45.3" height="26.0" rx="4" class="card"/>
+<text x="183.4" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">system</text>
+<rect x="208.1" y="34.0" width="33.5" height="26.0" rx="4" class="card"/>
+<text x="224.8" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">hire</text>
+<rect x="243.6" y="34.0" width="51.2" height="26.0" rx="4" class="card-hi"/>
+<text x="269.2" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">teacher</text>
+<rect x="296.8" y="34.0" width="39.4" height="26.0" rx="4" class="card"/>
+<text x="316.5" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">early</text>
+<rect x="338.2" y="34.0" width="62.9" height="26.0" rx="4" class="card"/>
+<text x="369.6" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">childhood</text>
+<rect x="403.1" y="34.0" width="62.9" height="26.0" rx="4" class="card"/>
+<text x="434.5" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">education</text>
+<rect x="468.0" y="34.0" width="33.5" height="26.0" rx="4" class="card"/>
+<text x="484.8" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">open</text>
+<rect x="503.5" y="34.0" width="51.2" height="26.0" rx="4" class="card"/>
+<text x="529.1" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">nursery</text>
+<rect x="556.7" y="34.0" width="39.4" height="26.0" rx="4" class="card"/>
+<text x="576.4" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">place</text>
+<rect x="598.1" y="34.0" width="33.5" height="26.0" rx="4" class="card"/>
+<text x="614.8" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">city</text>
+<rect x="633.6" y="34.0" width="33.5" height="26.0" rx="4" class="card"/>
+<text x="650.4" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">want</text>
+<rect x="669.1" y="34.0" width="39.4" height="26.0" rx="4" class="card"/>
+<text x="688.8" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">clear</text>
+<rect x="710.5" y="34.0" width="80.6" height="26.0" rx="4" class="card"/>
+<text x="750.8" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">waiting_list</text>
+<rect x="793.1" y="34.0" width="27.6" height="26.0" rx="4" class="card"/>
+<text x="806.9" y="51.0" text-anchor="middle" class="ink" style="font-size:10.5px">end</text>
+<text x="20.0" y="84.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">Windows of 10 words. Left: does the window contain school? teacher?</text>
+<path d="M80.0,98.0 V106.0 H552.7 V98.0" class="bracket-hi"/>
+<text x="20.0" y="107.0" text-anchor="start" class="ink" style="font-size:12px">✓  ✓</text>
+<path d="M115.5,120.0 V128.0 H594.1 V120.0" class="bracket-hi"/>
+<text x="20.0" y="129.0" text-anchor="start" class="ink" style="font-size:12px">✓  ✓</text>
+<path d="M162.8,142.0 V150.0 H629.6 V142.0" class="bracket"/>
+<text x="20.0" y="151.0" text-anchor="start" class="muted" style="font-size:12px">–  ✓</text>
+<path d="M210.1,164.0 V172.0 H665.1 V164.0" class="bracket"/>
+<text x="20.0" y="173.0" text-anchor="start" class="muted" style="font-size:12px">–  ✓</text>
+<path d="M245.6,186.0 V194.0 H706.5 V186.0" class="bracket"/>
+<text x="20.0" y="195.0" text-anchor="start" class="muted" style="font-size:12px">–  ✓</text>
+<path d="M298.8,208.0 V216.0 H789.1 V208.0" class="bracket"/>
+<text x="20.0" y="217.0" text-anchor="start" class="muted" style="font-size:12px">–  –</text>
+<path d="M340.2,230.0 V238.0 H818.7 V230.0" class="bracket"/>
+<text x="20.0" y="239.0" text-anchor="start" class="muted" style="font-size:12px">–  –</text>
+<text x="20.0" y="272.0" text-anchor="start" class="ink" style="font-size:12px">7 windows: school in 2, teacher in 5, both in 2.</text>
+<path d="M80.0,290.0 V298.0 H818.7 V290.0" class="bracket"/>
+<text x="20.0" y="299.0" text-anchor="start" class="muted" style="font-size:12px">70, 110</text>
+<text x="20.0" y="320.0" text-anchor="start" class="muted" style="font-size:12px">Windows of 70 (c_p) or 110 words (c_v): one window holds this whole text, since no text in the tutorial has more than 16 words.</text>
+</svg>

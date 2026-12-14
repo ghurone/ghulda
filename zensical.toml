@@ -42,6 +42,9 @@ nav = [
   ] },
 ]
 
+# Colours of the figures in docs/figures, for the light and dark themes.
+extra_css = ["stylesheets/figures.css"]
+
 extra_javascript = [
   "javascripts/mathjax.js",
   "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js",
@@ -79,6 +82,8 @@ pymdownx.details = {}
 pymdownx.highlight = {}
 pymdownx.superfences = {}
 pymdownx.arithmatex.generic = true
+# Inlines the SVG figures (docs/figures) into the pages, so they follow the theme.
+pymdownx.snippets = { base_path = ["docs/figures"], check_paths = true }
 
 # API reference generated from the NumPy-style docstrings.
 [project.plugins.mkdocstrings.handlers.python]

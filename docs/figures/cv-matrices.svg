@@ -1,0 +1,435 @@
+<svg class="gf" viewBox="0 0 760 380" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Pairwise NPMI behind c_v</title>
+<desc>Two grids of NPMI between every pair of ten words, counted in windows of 110 words. Left: the football topic, with mostly positive values in varied patterns; c_v 0.669. Right: ten random words that never share a text; every pair is about -0.74, so every row has the same pattern, and c_v is 0.734, higher than the real topic.</desc>
+<text x="20.0" y="22.0" text-anchor="start" class="ink" style="font-size:13px;font-weight:600">the football topic</text>
+<text x="20.0" y="40.0" text-anchor="start" class="ink" style="font-size:12px">c_v = 0.669</text>
+<text x="94.0" y="85.0" text-anchor="end" class="muted" style="font-size:10.5px">team</text>
+<rect x="101.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>team, team: 1.00</title></rect>
+<rect x="123.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.68"><title>team, league: 0.68</title></rect>
+<rect x="145.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.40"><title>team, fan: 0.40</title></rect>
+<rect x="167.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.23"><title>team, club: 0.23</title></rect>
+<rect x="189.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.11"><title>team, player: 0.11</title></rect>
+<rect x="211.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.34"><title>team, stadium: 0.34</title></rect>
+<rect x="233.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.26"><title>team, striker: 0.26</title></rect>
+<rect x="255.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.30"><title>team, game: 0.30</title></rect>
+<rect x="277.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.46"><title>team, coach: 0.46</title></rect>
+<rect x="299.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.31"><title>team, goal: 0.31</title></rect>
+<text x="94.0" y="107.0" text-anchor="end" class="muted" style="font-size:10.5px">league</text>
+<rect x="101.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.68"><title>league, team: 0.68</title></rect>
+<rect x="123.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>league, league: 1.00</title></rect>
+<rect x="145.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.32"><title>league, fan: 0.32</title></rect>
+<rect x="167.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.22"><title>league, club: 0.22</title></rect>
+<rect x="189.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.82"><title>league, player: -0.82</title></rect>
+<rect x="211.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.46"><title>league, stadium: 0.46</title></rect>
+<rect x="233.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.25"><title>league, striker: 0.25</title></rect>
+<rect x="255.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.42"><title>league, game: 0.42</title></rect>
+<rect x="277.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.12"><title>league, coach: 0.12</title></rect>
+<rect x="299.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.57"><title>league, goal: 0.57</title></rect>
+<text x="94.0" y="129.0" text-anchor="end" class="muted" style="font-size:10.5px">fan</text>
+<rect x="101.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.40"><title>fan, team: 0.40</title></rect>
+<rect x="123.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.32"><title>fan, league: 0.32</title></rect>
+<rect x="145.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>fan, fan: 1.00</title></rect>
+<rect x="167.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.38"><title>fan, club: 0.38</title></rect>
+<rect x="189.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.49"><title>fan, player: 0.49</title></rect>
+<rect x="211.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.60"><title>fan, stadium: 0.60</title></rect>
+<rect x="233.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.27"><title>fan, striker: 0.27</title></rect>
+<rect x="255.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.44"><title>fan, game: 0.44</title></rect>
+<rect x="277.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.14"><title>fan, coach: 0.14</title></rect>
+<rect x="299.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.23"><title>fan, goal: 0.23</title></rect>
+<text x="94.0" y="151.0" text-anchor="end" class="muted" style="font-size:10.5px">club</text>
+<rect x="101.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.23"><title>club, team: 0.23</title></rect>
+<rect x="123.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.22"><title>club, league: 0.22</title></rect>
+<rect x="145.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.38"><title>club, fan: 0.38</title></rect>
+<rect x="167.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>club, club: 1.00</title></rect>
+<rect x="189.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.63"><title>club, player: 0.63</title></rect>
+<rect x="211.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.40"><title>club, stadium: 0.40</title></rect>
+<rect x="233.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.11"><title>club, striker: 0.11</title></rect>
+<rect x="255.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.33"><title>club, game: 0.33</title></rect>
+<rect x="277.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.80"><title>club, coach: -0.80</title></rect>
+<rect x="299.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.78"><title>club, goal: -0.78</title></rect>
+<text x="94.0" y="173.0" text-anchor="end" class="muted" style="font-size:10.5px">player</text>
+<rect x="101.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.11"><title>player, team: 0.11</title></rect>
+<rect x="123.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.82"><title>player, league: -0.82</title></rect>
+<rect x="145.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.49"><title>player, fan: 0.49</title></rect>
+<rect x="167.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.63"><title>player, club: 0.63</title></rect>
+<rect x="189.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>player, player: 1.00</title></rect>
+<rect x="211.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.27"><title>player, stadium: 0.27</title></rect>
+<rect x="233.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.29"><title>player, striker: 0.29</title></rect>
+<rect x="255.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.33"><title>player, game: 0.33</title></rect>
+<rect x="277.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.17"><title>player, coach: 0.17</title></rect>
+<rect x="299.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.78"><title>player, goal: -0.78</title></rect>
+<text x="94.0" y="195.0" text-anchor="end" class="muted" style="font-size:10.5px">stadium</text>
+<rect x="101.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.34"><title>stadium, team: 0.34</title></rect>
+<rect x="123.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.46"><title>stadium, league: 0.46</title></rect>
+<rect x="145.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.60"><title>stadium, fan: 0.60</title></rect>
+<rect x="167.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.40"><title>stadium, club: 0.40</title></rect>
+<rect x="189.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.27"><title>stadium, player: 0.27</title></rect>
+<rect x="211.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>stadium, stadium: 1.00</title></rect>
+<rect x="233.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.11"><title>stadium, striker: 0.11</title></rect>
+<rect x="255.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.71"><title>stadium, game: 0.71</title></rect>
+<rect x="277.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.17"><title>stadium, coach: 0.17</title></rect>
+<rect x="299.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.25"><title>stadium, goal: 0.25</title></rect>
+<text x="94.0" y="217.0" text-anchor="end" class="muted" style="font-size:10.5px">striker</text>
+<rect x="101.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.26"><title>striker, team: 0.26</title></rect>
+<rect x="123.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.25"><title>striker, league: 0.25</title></rect>
+<rect x="145.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.27"><title>striker, fan: 0.27</title></rect>
+<rect x="167.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.11"><title>striker, club: 0.11</title></rect>
+<rect x="189.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.29"><title>striker, player: 0.29</title></rect>
+<rect x="211.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.11"><title>striker, stadium: 0.11</title></rect>
+<rect x="233.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>striker, striker: 1.00</title></rect>
+<rect x="255.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.36"><title>striker, game: 0.36</title></rect>
+<rect x="277.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.55"><title>striker, coach: 0.55</title></rect>
+<rect x="299.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.66"><title>striker, goal: 0.66</title></rect>
+<text x="94.0" y="239.0" text-anchor="end" class="muted" style="font-size:10.5px">game</text>
+<rect x="101.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.30"><title>game, team: 0.30</title></rect>
+<rect x="123.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.42"><title>game, league: 0.42</title></rect>
+<rect x="145.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.44"><title>game, fan: 0.44</title></rect>
+<rect x="167.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.33"><title>game, club: 0.33</title></rect>
+<rect x="189.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.33"><title>game, player: 0.33</title></rect>
+<rect x="211.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.71"><title>game, stadium: 0.71</title></rect>
+<rect x="233.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.36"><title>game, striker: 0.36</title></rect>
+<rect x="255.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>game, game: 1.00</title></rect>
+<rect x="277.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.22"><title>game, coach: 0.22</title></rect>
+<rect x="299.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.52"><title>game, goal: 0.52</title></rect>
+<text x="94.0" y="261.0" text-anchor="end" class="muted" style="font-size:10.5px">coach</text>
+<rect x="101.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.46"><title>coach, team: 0.46</title></rect>
+<rect x="123.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.12"><title>coach, league: 0.12</title></rect>
+<rect x="145.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.14"><title>coach, fan: 0.14</title></rect>
+<rect x="167.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.80"><title>coach, club: -0.80</title></rect>
+<rect x="189.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.17"><title>coach, player: 0.17</title></rect>
+<rect x="211.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.17"><title>coach, stadium: 0.17</title></rect>
+<rect x="233.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.55"><title>coach, striker: 0.55</title></rect>
+<rect x="255.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.22"><title>coach, game: 0.22</title></rect>
+<rect x="277.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>coach, coach: 1.00</title></rect>
+<rect x="299.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.34"><title>coach, goal: 0.34</title></rect>
+<text x="94.0" y="283.0" text-anchor="end" class="muted" style="font-size:10.5px">goal</text>
+<rect x="101.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="101.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.31"><title>goal, team: 0.31</title></rect>
+<rect x="123.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="123.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.57"><title>goal, league: 0.57</title></rect>
+<rect x="145.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="145.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.23"><title>goal, fan: 0.23</title></rect>
+<rect x="167.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="167.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.78"><title>goal, club: -0.78</title></rect>
+<rect x="189.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="189.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.78"><title>goal, player: -0.78</title></rect>
+<rect x="211.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="211.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.25"><title>goal, stadium: 0.25</title></rect>
+<rect x="233.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="233.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.66"><title>goal, striker: 0.66</title></rect>
+<rect x="255.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="255.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.52"><title>goal, game: 0.52</title></rect>
+<rect x="277.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="277.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="0.34"><title>goal, coach: 0.34</title></rect>
+<rect x="299.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="299.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>goal, goal: 1.00</title></rect>
+<text x="100.0" y="310.0" text-anchor="start" class="muted" style="font-size:11px">each row: one word’s NPMI with all ten</text>
+<text x="395.0" y="22.0" text-anchor="start" class="ink" style="font-size:13px;font-weight:600">ten random words</text>
+<text x="395.0" y="40.0" text-anchor="start" class="ink" style="font-size:12px">c_v = 0.734</text>
+<text x="469.0" y="85.0" text-anchor="end" class="muted" style="font-size:10.5px">expand</text>
+<rect x="476.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="71.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>expand, expand: 1.00</title></rect>
+<rect x="498.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.70"><title>expand, area: -0.70</title></rect>
+<rect x="520.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.70"><title>expand, material: -0.70</title></rect>
+<rect x="542.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>expand, take: -0.74</title></rect>
+<rect x="564.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>expand, debt: -0.73</title></rect>
+<rect x="586.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>expand, week: -0.73</title></rect>
+<rect x="608.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>expand, elderly: -0.72</title></rect>
+<rect x="630.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>expand, raise: -0.73</title></rect>
+<rect x="652.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>expand, surgery: -0.73</title></rect>
+<rect x="674.0" y="71.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="71.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>expand, real: -0.72</title></rect>
+<text x="469.0" y="107.0" text-anchor="end" class="muted" style="font-size:10.5px">area</text>
+<rect x="476.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.70"><title>area, expand: -0.70</title></rect>
+<rect x="498.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="93.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>area, area: 1.00</title></rect>
+<rect x="520.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.70"><title>area, material: -0.70</title></rect>
+<rect x="542.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>area, take: -0.74</title></rect>
+<rect x="564.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>area, debt: -0.73</title></rect>
+<rect x="586.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>area, week: -0.73</title></rect>
+<rect x="608.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>area, elderly: -0.72</title></rect>
+<rect x="630.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>area, raise: -0.73</title></rect>
+<rect x="652.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>area, surgery: -0.73</title></rect>
+<rect x="674.0" y="93.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="93.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>area, real: -0.72</title></rect>
+<text x="469.0" y="129.0" text-anchor="end" class="muted" style="font-size:10.5px">material</text>
+<rect x="476.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.70"><title>material, expand: -0.70</title></rect>
+<rect x="498.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.70"><title>material, area: -0.70</title></rect>
+<rect x="520.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="115.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>material, material: 1.00</title></rect>
+<rect x="542.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>material, take: -0.74</title></rect>
+<rect x="564.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>material, debt: -0.73</title></rect>
+<rect x="586.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>material, week: -0.73</title></rect>
+<rect x="608.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>material, elderly: -0.72</title></rect>
+<rect x="630.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>material, raise: -0.73</title></rect>
+<rect x="652.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>material, surgery: -0.73</title></rect>
+<rect x="674.0" y="115.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="115.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>material, real: -0.72</title></rect>
+<text x="469.0" y="151.0" text-anchor="end" class="muted" style="font-size:10.5px">take</text>
+<rect x="476.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>take, expand: -0.74</title></rect>
+<rect x="498.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>take, area: -0.74</title></rect>
+<rect x="520.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>take, material: -0.74</title></rect>
+<rect x="542.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="137.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>take, take: 1.00</title></rect>
+<rect x="564.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.77"><title>take, debt: -0.77</title></rect>
+<rect x="586.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.77"><title>take, week: -0.77</title></rect>
+<rect x="608.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.76"><title>take, elderly: -0.76</title></rect>
+<rect x="630.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.77"><title>take, raise: -0.77</title></rect>
+<rect x="652.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.77"><title>take, surgery: -0.77</title></rect>
+<rect x="674.0" y="137.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="137.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.76"><title>take, real: -0.76</title></rect>
+<text x="469.0" y="173.0" text-anchor="end" class="muted" style="font-size:10.5px">debt</text>
+<rect x="476.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>debt, expand: -0.73</title></rect>
+<rect x="498.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>debt, area: -0.73</title></rect>
+<rect x="520.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>debt, material: -0.73</title></rect>
+<rect x="542.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.77"><title>debt, take: -0.77</title></rect>
+<rect x="564.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="159.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>debt, debt: 1.00</title></rect>
+<rect x="586.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>debt, week: -0.75</title></rect>
+<rect x="608.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>debt, elderly: -0.74</title></rect>
+<rect x="630.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>debt, raise: -0.75</title></rect>
+<rect x="652.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>debt, surgery: -0.75</title></rect>
+<rect x="674.0" y="159.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="159.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>debt, real: -0.74</title></rect>
+<text x="469.0" y="195.0" text-anchor="end" class="muted" style="font-size:10.5px">week</text>
+<rect x="476.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>week, expand: -0.73</title></rect>
+<rect x="498.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>week, area: -0.73</title></rect>
+<rect x="520.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>week, material: -0.73</title></rect>
+<rect x="542.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.77"><title>week, take: -0.77</title></rect>
+<rect x="564.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>week, debt: -0.75</title></rect>
+<rect x="586.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="181.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>week, week: 1.00</title></rect>
+<rect x="608.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>week, elderly: -0.74</title></rect>
+<rect x="630.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>week, raise: -0.75</title></rect>
+<rect x="652.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>week, surgery: -0.75</title></rect>
+<rect x="674.0" y="181.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="181.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>week, real: -0.74</title></rect>
+<text x="469.0" y="217.0" text-anchor="end" class="muted" style="font-size:10.5px">elderly</text>
+<rect x="476.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>elderly, expand: -0.72</title></rect>
+<rect x="498.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>elderly, area: -0.72</title></rect>
+<rect x="520.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>elderly, material: -0.72</title></rect>
+<rect x="542.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.76"><title>elderly, take: -0.76</title></rect>
+<rect x="564.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>elderly, debt: -0.74</title></rect>
+<rect x="586.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>elderly, week: -0.74</title></rect>
+<rect x="608.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="203.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>elderly, elderly: 1.00</title></rect>
+<rect x="630.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>elderly, raise: -0.74</title></rect>
+<rect x="652.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>elderly, surgery: -0.74</title></rect>
+<rect x="674.0" y="203.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="203.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>elderly, real: -0.73</title></rect>
+<text x="469.0" y="239.0" text-anchor="end" class="muted" style="font-size:10.5px">raise</text>
+<rect x="476.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>raise, expand: -0.73</title></rect>
+<rect x="498.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>raise, area: -0.73</title></rect>
+<rect x="520.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>raise, material: -0.73</title></rect>
+<rect x="542.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.77"><title>raise, take: -0.77</title></rect>
+<rect x="564.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>raise, debt: -0.75</title></rect>
+<rect x="586.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>raise, week: -0.75</title></rect>
+<rect x="608.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>raise, elderly: -0.74</title></rect>
+<rect x="630.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="225.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>raise, raise: 1.00</title></rect>
+<rect x="652.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>raise, surgery: -0.75</title></rect>
+<rect x="674.0" y="225.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="225.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>raise, real: -0.74</title></rect>
+<text x="469.0" y="261.0" text-anchor="end" class="muted" style="font-size:10.5px">surgery</text>
+<rect x="476.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>surgery, expand: -0.73</title></rect>
+<rect x="498.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>surgery, area: -0.73</title></rect>
+<rect x="520.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>surgery, material: -0.73</title></rect>
+<rect x="542.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.77"><title>surgery, take: -0.77</title></rect>
+<rect x="564.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>surgery, debt: -0.75</title></rect>
+<rect x="586.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>surgery, week: -0.75</title></rect>
+<rect x="608.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>surgery, elderly: -0.74</title></rect>
+<rect x="630.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.75"><title>surgery, raise: -0.75</title></rect>
+<rect x="652.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="247.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>surgery, surgery: 1.00</title></rect>
+<rect x="674.0" y="247.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="247.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>surgery, real: -0.74</title></rect>
+<text x="469.0" y="283.0" text-anchor="end" class="muted" style="font-size:10.5px">real</text>
+<rect x="476.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="476.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>real, expand: -0.72</title></rect>
+<rect x="498.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="498.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>real, area: -0.72</title></rect>
+<rect x="520.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="520.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.72"><title>real, material: -0.72</title></rect>
+<rect x="542.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="542.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.76"><title>real, take: -0.76</title></rect>
+<rect x="564.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="564.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>real, debt: -0.74</title></rect>
+<rect x="586.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="586.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>real, week: -0.74</title></rect>
+<rect x="608.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="608.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.73"><title>real, elderly: -0.73</title></rect>
+<rect x="630.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="630.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>real, raise: -0.74</title></rect>
+<rect x="652.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="652.0" y="269.0" width="20" height="20" rx="2" class="div-neg" fill-opacity="0.74"><title>real, surgery: -0.74</title></rect>
+<rect x="674.0" y="269.0" width="20.0" height="20.0" rx="2" class="div-mid"/>
+<rect x="674.0" y="269.0" width="20" height="20" rx="2" class="div-pos" fill-opacity="1.00"><title>real, real: 1.00</title></rect>
+<text x="475.0" y="310.0" text-anchor="start" class="muted" style="font-size:11px">each row: one word’s NPMI with all ten</text>
+<rect x="100.0" y="336.0" width="12.0" height="12.0" rx="2" class="div-neg"/>
+<text x="118.0" y="347.0" text-anchor="start" class="ink" style="font-size:12px">never together (about −0.7 to −0.8)</text>
+<rect x="370.0" y="336.0" width="12.0" height="12.0" rx="2" class="div-pos"/>
+<text x="388.0" y="347.0" text-anchor="start" class="ink" style="font-size:12px">together more than chance</text>
+<text x="100.0" y="370.0" text-anchor="start" class="muted" style="font-size:12px">c_v compares each row with the sum of all rows. On the right every row has the same pattern, so they all agree.</text>
+</svg>

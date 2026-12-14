@@ -1,0 +1,52 @@
+<svg class="gf" viewBox="0 0 760 474" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Text 56, word by word</title>
+<desc>Each word of text 56 with the share of it that each topic explains. price, high, review and increase go to economy; university, student and rector to education; protest and promise are split. campus and restaurant were removed from the vocabulary. Overall the text is 61% economy and 39% education.</desc>
+<text x="20.0" y="22.0" text-anchor="start" class="muted" style="font-size:12px;font-style:italic">&quot;University students protested against the higher price of the campus restaurant.</text>
+<text x="20.0" y="40.0" text-anchor="start" class="muted" style="font-size:12px;font-style:italic">The rector promised to review the increase.&quot;</text>
+<rect x="430.0" y="61.0" width="10.0" height="10.0" rx="2" class="t0"/>
+<text x="445.0" y="70.0" text-anchor="start" class="ink" style="font-size:12px">economy</text>
+<rect x="510.0" y="61.0" width="10.0" height="10.0" rx="2" class="t3"/>
+<text x="525.0" y="70.0" text-anchor="start" class="ink" style="font-size:12px">education</text>
+<text x="20.0" y="110.0" text-anchor="start" class="ink" style="font-size:13px">university</text>
+<rect x="150.0" y="100.0" width="15.5" height="12.0" rx="3" class="t0"><title>university: economy 7%</title></rect>
+<rect x="167.5" y="100.0" width="240.5" height="12.0" rx="3" class="t3"><title>university: education 93%</title></rect>
+<text x="424.0" y="110.0" text-anchor="start" class="muted" style="font-size:12px">93% education, 7% economy</text>
+<text x="20.0" y="136.0" text-anchor="start" class="ink" style="font-size:13px">student</text>
+<rect x="150.0" y="126.0" width="1.0" height="12.0" rx="3" class="t0"><title>student: economy 1%</title></rect>
+<rect x="152.3" y="126.0" width="255.7" height="12.0" rx="3" class="t3"><title>student: education 99%</title></rect>
+<text x="424.0" y="136.0" text-anchor="start" class="muted" style="font-size:12px">99% education</text>
+<text x="20.0" y="162.0" text-anchor="start" class="ink" style="font-size:13px">protest</text>
+<rect x="150.0" y="152.0" width="193.4" height="12.0" rx="3" class="t0"><title>protest: economy 75%</title></rect>
+<rect x="345.4" y="152.0" width="62.6" height="12.0" rx="3" class="t3"><title>protest: education 25%</title></rect>
+<text x="424.0" y="162.0" text-anchor="start" class="muted" style="font-size:12px">75% economy, 25% education</text>
+<text x="20.0" y="188.0" text-anchor="start" class="ink" style="font-size:13px">high</text>
+<rect x="150.0" y="178.0" width="257.2" height="12.0" rx="3" class="t0"><title>high: economy 100%</title></rect>
+<text x="424.0" y="188.0" text-anchor="start" class="muted" style="font-size:12px">100% economy</text>
+<text x="20.0" y="214.0" text-anchor="start" class="ink" style="font-size:13px">price</text>
+<rect x="150.0" y="204.0" width="257.0" height="12.0" rx="3" class="t0"><title>price: economy 100%</title></rect>
+<text x="424.0" y="214.0" text-anchor="start" class="muted" style="font-size:12px">100% economy</text>
+<text x="20.0" y="240.0" text-anchor="start" class="strike" style="font-size:13px">campus</text>
+<text x="150.0" y="240.0" text-anchor="start" class="muted" style="font-size:12px">not in the vocabulary: appears in only one text</text>
+<text x="20.0" y="266.0" text-anchor="start" class="strike" style="font-size:13px">restaurant</text>
+<text x="150.0" y="266.0" text-anchor="start" class="muted" style="font-size:12px">not in the vocabulary: appears in only one text</text>
+<text x="20.0" y="292.0" text-anchor="start" class="ink" style="font-size:13px">rector</text>
+<rect x="150.0" y="282.0" width="1.4" height="12.0" rx="3" class="t0"><title>rector: economy 1%</title></rect>
+<rect x="153.4" y="282.0" width="254.6" height="12.0" rx="3" class="t3"><title>rector: education 99%</title></rect>
+<text x="424.0" y="292.0" text-anchor="start" class="muted" style="font-size:12px">99% education</text>
+<text x="20.0" y="318.0" text-anchor="start" class="ink" style="font-size:13px">promise</text>
+<rect x="150.0" y="308.0" width="175.8" height="12.0" rx="3" class="t0"><title>promise: economy 68%</title></rect>
+<rect x="327.8" y="308.0" width="80.2" height="12.0" rx="3" class="t3"><title>promise: education 32%</title></rect>
+<text x="424.0" y="318.0" text-anchor="start" class="muted" style="font-size:12px">68% economy, 32% education</text>
+<text x="20.0" y="344.0" text-anchor="start" class="ink" style="font-size:13px">review</text>
+<rect x="150.0" y="334.0" width="257.1" height="12.0" rx="3" class="t0"><title>review: economy 100%</title></rect>
+<text x="424.0" y="344.0" text-anchor="start" class="muted" style="font-size:12px">100% economy</text>
+<text x="20.0" y="370.0" text-anchor="start" class="ink" style="font-size:13px">increase</text>
+<rect x="150.0" y="360.0" width="256.5" height="12.0" rx="3" class="t0"><title>increase: economy 99%</title></rect>
+<rect x="408.5" y="360.0" width="1.0" height="12.0" rx="3" class="t3"><title>increase: education 1%</title></rect>
+<text x="424.0" y="370.0" text-anchor="start" class="muted" style="font-size:12px">99% economy</text>
+<text x="20.0" y="418.0" text-anchor="start" class="ink" style="font-size:13px;font-weight:600">The whole text</text>
+<rect x="150.0" y="400.0" width="157.8" height="28.0" rx="4" class="t0"><title>economy 61%</title></rect>
+<rect x="309.8" y="400.0" width="99.7" height="28.0" rx="4" class="t3"><title>education 39%</title></rect>
+<text x="158.0" y="419.0" text-anchor="start" class="on-fill" style="font-size:12px;font-weight:600">61% economy</text>
+<text x="317.8" y="419.0" text-anchor="start" class="on-fill-dark" style="font-size:12px;font-weight:600">39% education</text>
+</svg>

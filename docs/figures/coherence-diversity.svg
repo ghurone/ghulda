@@ -1,0 +1,34 @@
+<svg class="gf" viewBox="0 0 760 300" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Coherence and diversity of three sets of topics</title>
+<desc>Three sets of four topics plotted by mean c_npmi and diversity. Four copies of the football topic: coherence 0.136, diversity 0.275. Four sets of random words: coherence -0.585, diversity 0.95. The tutorial&#x27;s topics: coherence 0.055, diversity 0.95, the only set good on both.</desc>
+<line x1="90.0" y1="240.0" x2="510.0" y2="240.0" class="grid"/>
+<text x="82.0" y="244.0" text-anchor="end" class="muted" style="font-size:11px">0</text>
+<line x1="90.0" y1="192.5" x2="510.0" y2="192.5" class="grid"/>
+<text x="82.0" y="196.5" text-anchor="end" class="muted" style="font-size:11px">0.25</text>
+<line x1="90.0" y1="145.0" x2="510.0" y2="145.0" class="grid"/>
+<text x="82.0" y="149.0" text-anchor="end" class="muted" style="font-size:11px">0.5</text>
+<line x1="90.0" y1="97.5" x2="510.0" y2="97.5" class="grid"/>
+<text x="82.0" y="101.5" text-anchor="end" class="muted" style="font-size:11px">0.75</text>
+<line x1="90.0" y1="50.0" x2="510.0" y2="50.0" class="grid"/>
+<text x="82.0" y="54.0" text-anchor="end" class="muted" style="font-size:11px">1</text>
+<text x="132.0" y="258.0" text-anchor="middle" class="muted" style="font-size:11px">−0.6</text>
+<text x="216.0" y="258.0" text-anchor="middle" class="muted" style="font-size:11px">−0.4</text>
+<text x="300.0" y="258.0" text-anchor="middle" class="muted" style="font-size:11px">−0.2</text>
+<text x="384.0" y="258.0" text-anchor="middle" class="muted" style="font-size:11px">0</text>
+<text x="468.0" y="258.0" text-anchor="middle" class="muted" style="font-size:11px">0.2</text>
+<line x1="90.0" y1="240.0" x2="510.0" y2="240.0" class="axis"/>
+<text x="300.0" y="278.0" text-anchor="middle" class="muted" style="font-size:12px">coherence (mean c_npmi) →</text>
+<text x="20.0" y="32.0" text-anchor="start" class="muted" style="font-size:12px">diversity ↑</text>
+<circle cx="441.2" cy="187.8" r="6" class="dot-strong"><title>four copies of football: c_npmi 0.136, diversity 0.28</title></circle>
+<circle cx="441.2" cy="187.8" r="6" class="ring"/>
+<text x="453.2" y="191.8" text-anchor="start" class="ink" style="font-size:12px">four copies of football</text>
+<text x="453.2" y="207.8" text-anchor="start" class="muted" style="font-size:11px">coherent but repeated (0.14, 0.28)</text>
+<circle cx="138.3" cy="59.5" r="6" class="dot-strong"><title>four sets of random words: c_npmi -0.585, diversity 0.95</title></circle>
+<circle cx="138.3" cy="59.5" r="6" class="ring"/>
+<text x="150.3" y="63.5" text-anchor="start" class="ink" style="font-size:12px">four sets of random words</text>
+<text x="150.3" y="79.5" text-anchor="start" class="muted" style="font-size:11px">all different, none coherent (−0.58, 0.95)</text>
+<circle cx="407.0" cy="59.5" r="6" class="t0"><title>the tutorial&#x27;s 4 topics: c_npmi 0.055, diversity 0.95</title></circle>
+<circle cx="407.0" cy="59.5" r="6" class="ring"/>
+<text x="419.0" y="81.5" text-anchor="start" class="ink" style="font-size:12px">the tutorial&#x27;s 4 topics</text>
+<text x="419.0" y="97.5" text-anchor="start" class="muted" style="font-size:11px">coherent and different (0.05, 0.95)</text>
+</svg>

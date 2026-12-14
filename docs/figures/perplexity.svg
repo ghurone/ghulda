@@ -1,0 +1,30 @@
+<svg class="gf" viewBox="0 0 760 260" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Perplexity of the tutorial model, pass by pass</title>
+<desc>Perplexity after each of the 100 passes of the tutorial, on a logarithmic scale. It falls from 3132 after the first pass to 517 after the second and 213 after the last, flattening out after about 30 passes.</desc>
+<line x1="70.0" y1="195.1" x2="630.0" y2="195.1" class="grid"/>
+<text x="62.0" y="199.1" text-anchor="end" class="muted" style="font-size:11px">200</text>
+<line x1="70.0" y1="147.7" x2="630.0" y2="147.7" class="grid"/>
+<text x="62.0" y="151.7" text-anchor="end" class="muted" style="font-size:11px">500</text>
+<line x1="70.0" y1="111.8" x2="630.0" y2="111.8" class="grid"/>
+<text x="62.0" y="115.8" text-anchor="end" class="muted" style="font-size:11px">1,000</text>
+<line x1="70.0" y1="75.9" x2="630.0" y2="75.9" class="grid"/>
+<text x="62.0" y="79.9" text-anchor="end" class="muted" style="font-size:11px">2,000</text>
+<text x="70.0" y="228.0" text-anchor="middle" class="muted" style="font-size:11px">1</text>
+<text x="177.5" y="228.0" text-anchor="middle" class="muted" style="font-size:11px">20</text>
+<text x="290.6" y="228.0" text-anchor="middle" class="muted" style="font-size:11px">40</text>
+<text x="403.7" y="228.0" text-anchor="middle" class="muted" style="font-size:11px">60</text>
+<text x="516.9" y="228.0" text-anchor="middle" class="muted" style="font-size:11px">80</text>
+<text x="630.0" y="228.0" text-anchor="middle" class="muted" style="font-size:11px">100</text>
+<line x1="70.0" y1="210.0" x2="630.0" y2="210.0" class="axis"/>
+<text x="350.0" y="248.0" text-anchor="middle" class="muted" style="font-size:12px">pass</text>
+<polyline points="70.0,52.7 75.7,146.0 81.3,153.2 87.0,157.8 92.6,160.5 98.3,163.0 103.9,164.9 109.6,166.5 115.3,168.4 120.9,169.9 126.6,171.0 132.2,172.1 137.9,173.4 143.5,174.4 149.2,175.2 154.8,176.7 160.5,178.5 166.2,179.6 171.8,180.8 177.5,182.5 183.1,184.2 188.8,185.3 194.4,185.9 200.1,186.2 205.8,186.5 211.4,186.9 217.1,187.3 222.7,187.6 228.4,187.7 234.0,187.9 239.7,188.0 245.4,188.2 251.0,188.3 256.7,188.4 262.3,188.5 268.0,188.6 273.6,188.7 279.3,188.8 284.9,188.9 290.6,189.0 296.3,189.1 301.9,189.1 307.6,189.2 313.2,189.3 318.9,189.4 324.5,189.4 330.2,189.5 335.9,189.6 341.5,189.6 347.2,189.7 352.8,189.7 358.5,189.8 364.1,189.8 369.8,189.9 375.5,189.9 381.1,190.0 386.8,190.0 392.4,190.1 398.1,190.1 403.7,190.2 409.4,190.2 415.1,190.3 420.7,190.4 426.4,190.5 432.0,190.6 437.7,190.6 443.3,190.7 449.0,190.7 454.6,190.9 460.3,191.0 466.0,191.0 471.6,191.0 477.3,191.1 482.9,191.2 488.6,191.3 494.2,191.3 499.9,191.4 505.6,191.4 511.2,191.4 516.9,191.5 522.5,191.5 528.2,191.5 533.8,191.6 539.5,191.6 545.2,191.6 550.8,191.6 556.5,191.7 562.1,191.7 567.8,191.7 573.4,191.7 579.1,191.8 584.7,191.8 590.4,191.8 596.1,191.8 601.7,191.9 607.4,191.9 613.0,191.9 618.7,191.9 624.3,191.9 630.0,192.0" class="line-t0"/>
+<circle cx="70.0" cy="52.7" r="4" class="t0"/>
+<circle cx="70.0" cy="52.7" r="4" class="ring"/>
+<circle cx="630.0" cy="192.0" r="4" class="t0"/>
+<circle cx="630.0" cy="192.0" r="4" class="ring"/>
+<text x="80.0" y="56.7" text-anchor="start" class="ink" style="font-size:12px">3,132 after pass 1</text>
+<circle cx="75.7" cy="146.0" r="3" class="dot"/>
+<text x="87.7" y="138.0" text-anchor="start" class="muted" style="font-size:12px">517 after pass 2</text>
+<text x="638.0" y="182.0" text-anchor="start" class="ink" style="font-size:12px">212.5</text>
+<text x="72.0" y="28.0" text-anchor="start" class="muted" style="font-size:12px">perplexity (log scale; lower is better)</text>
+</svg>

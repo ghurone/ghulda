@@ -1,0 +1,103 @@
+<svg class="gf" viewBox="0 0 750 298" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>The tutorial&#x27;s topics, pass by pass</title>
+<desc>The four most probable words of each topic after passes 1, 5, 10, 25 and 100. Economy, health and education are recognisable from the first pass. The football topic starts as a mix of words from other themes and becomes team, league, fan, club by pass 25. Words in the final top eight of their topic are in full ink; the others are faint.</desc>
+<rect x="90.0" y="30.0" width="10.0" height="10.0" rx="2" class="t0"/>
+<text x="105.0" y="40.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">topic 0: economy</text>
+<rect x="250.0" y="30.0" width="10.0" height="10.0" rx="2" class="t1"/>
+<text x="265.0" y="40.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">topic 1: health</text>
+<rect x="410.0" y="30.0" width="10.0" height="10.0" rx="2" class="t2"/>
+<text x="425.0" y="40.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">topic 2: football</text>
+<rect x="570.0" y="30.0" width="10.0" height="10.0" rx="2" class="t3"/>
+<text x="585.0" y="40.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">topic 3: education</text>
+<line x1="20.0" y1="50.0" x2="730.0" y2="50.0" class="grid"/>
+<text x="20.0" y="70.0" text-anchor="start" class="muted" style="font-size:12px">pass 1</text>
+<text x="90.0" y="64.0" text-anchor="start" class="ink" style="font-size:12px">fall</text>
+<text x="124.9" y="64.0" text-anchor="start" class="ink" style="font-size:12px">rise</text>
+<text x="90.0" y="82.0" text-anchor="start" class="faint" style="font-size:12px">state</text>
+<text x="131.6" y="82.0" text-anchor="start" class="ink" style="font-size:12px">inflation</text>
+<text x="250.0" y="64.0" text-anchor="start" class="ink" style="font-size:12px">hospital</text>
+<text x="311.8" y="64.0" text-anchor="start" class="faint" style="font-size:12px">system</text>
+<text x="250.0" y="82.0" text-anchor="start" class="ink" style="font-size:12px">vaccine</text>
+<text x="305.0" y="82.0" text-anchor="start" class="ink" style="font-size:12px">patient</text>
+<text x="410.0" y="64.0" text-anchor="start" class="faint" style="font-size:12px">open</text>
+<text x="444.9" y="64.0" text-anchor="start" class="faint" style="font-size:12px">city</text>
+<text x="410.0" y="82.0" text-anchor="start" class="faint" style="font-size:12px">student</text>
+<text x="465.0" y="82.0" text-anchor="start" class="faint" style="font-size:12px">government</text>
+<text x="570.0" y="64.0" text-anchor="start" class="ink" style="font-size:12px">teacher</text>
+<text x="625.0" y="64.0" text-anchor="start" class="ink" style="font-size:12px">school</text>
+<text x="570.0" y="82.0" text-anchor="start" class="ink" style="font-size:12px">student</text>
+<text x="625.0" y="82.0" text-anchor="start" class="ink" style="font-size:12px">receive</text>
+<line x1="20.0" y1="90.0" x2="730.0" y2="90.0" class="grid"/>
+<text x="20.0" y="110.0" text-anchor="start" class="muted" style="font-size:12px">pass 5</text>
+<text x="90.0" y="104.0" text-anchor="start" class="ink" style="font-size:12px">fall</text>
+<text x="124.9" y="104.0" text-anchor="start" class="ink" style="font-size:12px">high</text>
+<text x="90.0" y="122.0" text-anchor="start" class="ink" style="font-size:12px">inflation</text>
+<text x="158.5" y="122.0" text-anchor="start" class="ink" style="font-size:12px">interest_rate</text>
+<text x="250.0" y="104.0" text-anchor="start" class="ink" style="font-size:12px">hospital</text>
+<text x="311.8" y="104.0" text-anchor="start" class="ink" style="font-size:12px">open</text>
+<text x="250.0" y="122.0" text-anchor="start" class="ink" style="font-size:12px">patient</text>
+<text x="305.0" y="122.0" text-anchor="start" class="faint" style="font-size:12px">system</text>
+<text x="410.0" y="104.0" text-anchor="start" class="faint" style="font-size:12px">government</text>
+<text x="485.2" y="104.0" text-anchor="start" class="faint" style="font-size:12px">student</text>
+<text x="410.0" y="122.0" text-anchor="start" class="ink" style="font-size:12px">team</text>
+<text x="444.9" y="122.0" text-anchor="start" class="faint" style="font-size:12px">cut</text>
+<text x="570.0" y="104.0" text-anchor="start" class="ink" style="font-size:12px">teacher</text>
+<text x="625.0" y="104.0" text-anchor="start" class="ink" style="font-size:12px">student</text>
+<text x="570.0" y="122.0" text-anchor="start" class="ink" style="font-size:12px">school</text>
+<text x="618.3" y="122.0" text-anchor="start" class="ink" style="font-size:12px">university</text>
+<line x1="20.0" y1="130.0" x2="730.0" y2="130.0" class="grid"/>
+<text x="20.0" y="150.0" text-anchor="start" class="muted" style="font-size:12px">pass 10</text>
+<text x="90.0" y="144.0" text-anchor="start" class="ink" style="font-size:12px">inflation</text>
+<text x="158.5" y="144.0" text-anchor="start" class="ink" style="font-size:12px">fall</text>
+<text x="90.0" y="162.0" text-anchor="start" class="ink" style="font-size:12px">interest_rate</text>
+<text x="185.4" y="162.0" text-anchor="start" class="ink" style="font-size:12px">high</text>
+<text x="250.0" y="144.0" text-anchor="start" class="ink" style="font-size:12px">hospital</text>
+<text x="311.8" y="144.0" text-anchor="start" class="ink" style="font-size:12px">open</text>
+<text x="250.0" y="162.0" text-anchor="start" class="ink" style="font-size:12px">patient</text>
+<text x="305.0" y="162.0" text-anchor="start" class="faint" style="font-size:12px">system</text>
+<text x="410.0" y="144.0" text-anchor="start" class="ink" style="font-size:12px">team</text>
+<text x="444.9" y="144.0" text-anchor="start" class="faint" style="font-size:12px">student</text>
+<text x="410.0" y="162.0" text-anchor="start" class="faint" style="font-size:12px">increase</text>
+<text x="471.8" y="162.0" text-anchor="start" class="faint" style="font-size:12px">raise</text>
+<text x="570.0" y="144.0" text-anchor="start" class="ink" style="font-size:12px">student</text>
+<text x="625.0" y="144.0" text-anchor="start" class="ink" style="font-size:12px">teacher</text>
+<text x="570.0" y="162.0" text-anchor="start" class="ink" style="font-size:12px">school</text>
+<text x="618.3" y="162.0" text-anchor="start" class="ink" style="font-size:12px">university</text>
+<line x1="20.0" y1="170.0" x2="730.0" y2="170.0" class="grid"/>
+<text x="20.0" y="190.0" text-anchor="start" class="muted" style="font-size:12px">pass 25</text>
+<text x="90.0" y="184.0" text-anchor="start" class="ink" style="font-size:12px">inflation</text>
+<text x="158.5" y="184.0" text-anchor="start" class="ink" style="font-size:12px">fall</text>
+<text x="90.0" y="202.0" text-anchor="start" class="ink" style="font-size:12px">interest_rate</text>
+<text x="185.4" y="202.0" text-anchor="start" class="ink" style="font-size:12px">high</text>
+<text x="250.0" y="184.0" text-anchor="start" class="ink" style="font-size:12px">hospital</text>
+<text x="311.8" y="184.0" text-anchor="start" class="ink" style="font-size:12px">open</text>
+<text x="250.0" y="202.0" text-anchor="start" class="ink" style="font-size:12px">patient</text>
+<text x="305.0" y="202.0" text-anchor="start" class="ink" style="font-size:12px">health_centre</text>
+<text x="410.0" y="184.0" text-anchor="start" class="ink" style="font-size:12px">team</text>
+<text x="444.9" y="184.0" text-anchor="start" class="ink" style="font-size:12px">fan</text>
+<text x="410.0" y="202.0" text-anchor="start" class="ink" style="font-size:12px">league</text>
+<text x="458.3" y="202.0" text-anchor="start" class="ink" style="font-size:12px">club</text>
+<text x="570.0" y="184.0" text-anchor="start" class="ink" style="font-size:12px">student</text>
+<text x="625.0" y="184.0" text-anchor="start" class="ink" style="font-size:12px">school</text>
+<text x="570.0" y="202.0" text-anchor="start" class="ink" style="font-size:12px">teacher</text>
+<text x="625.0" y="202.0" text-anchor="start" class="ink" style="font-size:12px">university</text>
+<line x1="20.0" y1="210.0" x2="730.0" y2="210.0" class="grid"/>
+<text x="20.0" y="230.0" text-anchor="start" class="muted" style="font-size:12px">pass 100</text>
+<text x="90.0" y="224.0" text-anchor="start" class="ink" style="font-size:12px">inflation</text>
+<text x="158.5" y="224.0" text-anchor="start" class="ink" style="font-size:12px">fall</text>
+<text x="90.0" y="242.0" text-anchor="start" class="ink" style="font-size:12px">interest_rate</text>
+<text x="185.4" y="242.0" text-anchor="start" class="ink" style="font-size:12px">high</text>
+<text x="250.0" y="224.0" text-anchor="start" class="ink" style="font-size:12px">hospital</text>
+<text x="311.8" y="224.0" text-anchor="start" class="ink" style="font-size:12px">open</text>
+<text x="250.0" y="242.0" text-anchor="start" class="ink" style="font-size:12px">patient</text>
+<text x="305.0" y="242.0" text-anchor="start" class="ink" style="font-size:12px">health_centre</text>
+<text x="410.0" y="224.0" text-anchor="start" class="ink" style="font-size:12px">team</text>
+<text x="444.9" y="224.0" text-anchor="start" class="ink" style="font-size:12px">league</text>
+<text x="410.0" y="242.0" text-anchor="start" class="ink" style="font-size:12px">fan</text>
+<text x="438.2" y="242.0" text-anchor="start" class="ink" style="font-size:12px">club</text>
+<text x="570.0" y="224.0" text-anchor="start" class="ink" style="font-size:12px">student</text>
+<text x="625.0" y="224.0" text-anchor="start" class="ink" style="font-size:12px">school</text>
+<text x="570.0" y="242.0" text-anchor="start" class="ink" style="font-size:12px">teacher</text>
+<text x="625.0" y="242.0" text-anchor="start" class="ink" style="font-size:12px">university</text>
+<text x="20.0" y="280.0" text-anchor="start" class="muted" style="font-size:12px">Full ink: the word is among the topic&#x27;s final top 8 words. Faint: it is not.</text>
+</svg>

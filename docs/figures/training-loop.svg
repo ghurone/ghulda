@@ -1,0 +1,36 @@
+<svg class="gf" viewBox="0 0 760 300" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>How ghulda trains LDA</title>
+<desc>A loop over chunks of texts. For each chunk: find the topic mixture of each text with the topics held fixed; optionally move alpha; compute what the topics would be if the whole corpus looked like the chunk, and move the topics part of the way there, by the learning rate rho. In the tutorial a chunk is 20 texts, a pass is 6 chunks and training makes 100 passes.</desc>
+<rect x="20.0" y="70.0" width="150.0" height="86.0" rx="8" class="card"/>
+<text x="32.0" y="94.0" text-anchor="start" class="ink" style="font-weight:600">Take the next</text>
+<text x="32.0" y="116.0" text-anchor="start" class="muted" style="font-size:12px">chunk of texts</text>
+<text x="32.0" y="134.0" text-anchor="start" class="muted" style="font-size:12px">(20 in the tutorial)</text>
+<rect x="210.0" y="70.0" width="160.0" height="86.0" rx="8" class="card"/>
+<text x="222.0" y="94.0" text-anchor="start" class="ink" style="font-weight:600">1. Inference</text>
+<text x="222.0" y="116.0" text-anchor="start" class="muted" style="font-size:12px">mixture of each text,</text>
+<text x="222.0" y="134.0" text-anchor="start" class="muted" style="font-size:12px">topics held fixed</text>
+<rect x="410.0" y="70.0" width="150.0" height="86.0" rx="8" class="card"/>
+<text x="422.0" y="94.0" text-anchor="start" class="ink" style="font-weight:600">2. Learn alpha</text>
+<text x="422.0" y="116.0" text-anchor="start" class="muted" style="font-size:12px">one small step</text>
+<text x="422.0" y="134.0" text-anchor="start" class="muted" style="font-size:12px">(if alpha=&#x27;auto&#x27;)</text>
+<rect x="600.0" y="70.0" width="140.0" height="86.0" rx="8" class="card"/>
+<text x="612.0" y="94.0" text-anchor="start" class="ink" style="font-weight:600">3. Update topics</text>
+<text x="612.0" y="116.0" text-anchor="start" class="muted" style="font-size:12px">move part of the</text>
+<text x="612.0" y="134.0" text-anchor="start" class="muted" style="font-size:12px">way (rate ρ)</text>
+<line x1="170.0" y1="113.0" x2="206.0" y2="113.0" class="arrow"/>
+<line x1="206.0" y1="113.0" x2="200.0" y2="116.6" class="arrow"/>
+<line x1="206.0" y1="113.0" x2="200.0" y2="109.4" class="arrow"/>
+<line x1="370.0" y1="113.0" x2="406.0" y2="113.0" class="arrow"/>
+<line x1="406.0" y1="113.0" x2="400.0" y2="116.6" class="arrow"/>
+<line x1="406.0" y1="113.0" x2="400.0" y2="109.4" class="arrow"/>
+<line x1="560.0" y1="113.0" x2="596.0" y2="113.0" class="arrow"/>
+<line x1="596.0" y1="113.0" x2="590.0" y2="116.6" class="arrow"/>
+<line x1="596.0" y1="113.0" x2="590.0" y2="109.4" class="arrow"/>
+<path d="M670,160 V214 Q670,226 658,226 H107 Q95,226 95,214 V164" class="arrow"/>
+<line x1="95.0" y1="170.0" x2="95.0" y2="160.0" class="arrow"/>
+<line x1="95.0" y1="160.0" x2="98.6" y2="166.0" class="arrow"/>
+<line x1="95.0" y1="160.0" x2="91.4" y2="166.0" class="arrow"/>
+<text x="380.0" y="246.0" text-anchor="middle" class="muted" style="font-size:12px">repeat: 6 chunks make one pass over the 120 texts; the tutorial makes 100 passes</text>
+<text x="20.0" y="30.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">Topic update:</text>
+<text x="118.0" y="30.0" text-anchor="start" class="muted" style="font-size:12px">new topics = (1 − ρ) × old topics + ρ × (topics suggested by this chunk)</text>
+</svg>
