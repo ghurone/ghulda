@@ -1,6 +1,6 @@
 # Changelog
 
-## 3.0.0 (unreleased)
+## 3.0.0 (2026-12-14)
 
 A rewrite of the library with no dependency on gensim. The reasons for the
 main changes are in [Design decisions](../explanation/design-decisions.md).

@@ -5,12 +5,22 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "GhuLDA"
 dynamic = ["version"]
-description = "Text preprocessing and a multithreaded LDA (online variational Bayes)"
+description = "Topic modeling in Python: text preprocessing and a multithreaded LDA (online variational Bayes) with learnable priors, coherence measures and grid search"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "Erick Ghuron", email = "ghuron@usp.br" }]
-keywords = ["ghu", "lda", "topic-modeling", "nlp"]
+keywords = [
+    "lda",
+    "topic-modeling",
+    "latent-dirichlet-allocation",
+    "nlp",
+    "natural-language-processing",
+    "text-mining",
+    "variational-inference",
+    "numba",
+    "spacy",
+]
 classifiers = [
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
@@ -32,8 +42,10 @@ compare = ["gensim>=4.3"]
 docs = ["zensical>=0.1.6,<0.2", "mkdocstrings[python]>=0.26", "ruff>=0.4"]
 
 [project.urls]
-Homepage = "https://github.com/ghurone/ghulda"
+Homepage = "https://ghurone.github.io/ghulda/"
 Documentation = "https://ghurone.github.io/ghulda/"
+Source = "https://github.com/ghurone/ghulda"
+Changelog = "https://ghurone.github.io/ghulda/reference/changelog/"
 
 [tool.setuptools]
 packages = ["ghulda"]
