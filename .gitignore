@@ -133,5 +133,5 @@ dmypy.json
 .pyre/
 
 .idea/
-
-.venv/
+# Local benchmarks (not published)
+benchmarks/
