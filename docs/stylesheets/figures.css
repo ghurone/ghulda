@@ -27,8 +27,11 @@
   --gf-wash: rgba(57, 135, 229, 0.14);
 }
 
+/* The theme gives figures width: fit-content, which for an SVG without its
+   own width means the width of the caption; take the full column instead. */
 .md-typeset figure.gf-figure {
   display: block;
+  width: 100%;
   margin: 1.6em 0;
   max-width: 100%;
   overflow-x: auto;
