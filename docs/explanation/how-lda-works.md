@@ -70,9 +70,9 @@ mixtures per text (120 × 4), and one row of word probabilities per topic
 
 <figure class="gf-figure">
 --8<-- "lda-matrices.svg"
-<figcaption>Six texts and nine words from the tutorial. Bottom right: real
-counts. Bottom left: the mixtures the model found; text 56 and text 99 mix
-two topics. Top: each topic's probability for each word (darker is more
+<figcaption>Five texts and seven words from the tutorial. Bottom right:
+real counts. Bottom left: the mixtures the model found; text 56 mixes two
+topics. Top: each topic's probability for each word (darker is more
 probable).</figcaption>
 </figure>
 

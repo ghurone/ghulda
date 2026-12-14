@@ -48,7 +48,7 @@ svg.gf {
   width: 100%;
   height: auto;
   font-family: var(--md-text-font-family, system-ui, -apple-system, "Segoe UI", sans-serif);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 svg.gf text { fill: var(--md-default-fg-color); }
@@ -57,6 +57,7 @@ svg.gf text.muted { fill: var(--md-default-fg-color--light); }
 svg.gf text.faint { fill: var(--md-default-fg-color--lighter); }
 svg.gf text.on-fill { fill: #ffffff; }
 svg.gf text.on-fill-dark { fill: #0b0b0b; }
+svg.gf text.on-ink { fill: var(--md-default-bg-color); }
 svg.gf text.strike { fill: var(--md-default-fg-color--lighter); text-decoration: line-through; }
 
 svg.gf .t0 { fill: var(--gf-t0); }

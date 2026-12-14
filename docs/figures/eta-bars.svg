@@ -1,68 +1,68 @@
-<svg class="gf" viewBox="0 0 760 250" role="img" xmlns="http://www.w3.org/2000/svg">
+<svg class="gf" viewBox="0 0 760 290" role="img" xmlns="http://www.w3.org/2000/svg">
 <title>Topics drawn with a small and a large eta</title>
 <desc>Two topics over a vocabulary of 20 words, drawn from a Dirichlet distribution and sorted. With eta 0.05 one word takes 84% of the probability; with eta 1 the probability spreads over many words.</desc>
-<text x="20.0" y="22.0" text-anchor="start" class="ink" style="font-weight:600">η = 0.05: a sharp topic</text>
-<text x="20.0" y="40.0" text-anchor="start" class="muted" style="font-size:12px">one word takes 84% of the probability</text>
-<line x1="50.0" y1="200.0" x2="370.0" y2="200.0" class="grid"/>
-<text x="44.0" y="204.0" text-anchor="end" class="muted" style="font-size:11px">0</text>
-<line x1="50.0" y1="163.9" x2="370.0" y2="163.9" class="grid"/>
-<text x="44.0" y="167.9" text-anchor="end" class="muted" style="font-size:11px">0.25</text>
-<line x1="50.0" y1="127.8" x2="370.0" y2="127.8" class="grid"/>
-<text x="44.0" y="131.8" text-anchor="end" class="muted" style="font-size:11px">0.5</text>
-<line x1="50.0" y1="91.7" x2="370.0" y2="91.7" class="grid"/>
-<text x="44.0" y="95.7" text-anchor="end" class="muted" style="font-size:11px">0.75</text>
-<path d="M53.0,200.0 V83.3 Q53.0,79.3 57.0,79.3 H59.0 Q63.0,79.3 63.0,83.3 V200.0 Z" class="t0"><title>word 1: 0.836</title></path>
-<path d="M69.0,200.0 V183.9 Q69.0,179.9 73.0,179.9 H75.0 Q79.0,179.9 79.0,183.9 V200.0 Z" class="t0"><title>word 2: 0.139</title></path>
-<path d="M85.0,200.0 V200.0 Q85.0,196.7 88.3,196.7 H91.7 Q95.0,196.7 95.0,200.0 V200.0 Z" class="t0"><title>word 3: 0.023</title></path>
-<path d="M101.0,200.0 V200.0 Q101.0,199.8 101.2,199.8 H110.8 Q111.0,199.8 111.0,200.0 V200.0 Z" class="t0"><title>word 4: 0.001</title></path>
-<path d="M117.0,200.0 V200.0 Q117.0,199.8 117.2,199.8 H126.8 Q127.0,199.8 127.0,200.0 V200.0 Z" class="t0"><title>word 5: 0.001</title></path>
-<path d="M133.0,200.0 V200.0 Q133.0,200.0 133.0,200.0 H143.0 Q143.0,200.0 143.0,200.0 V200.0 Z" class="t0"><title>word 6: 0.000</title></path>
-<path d="M149.0,200.0 V200.0 Q149.0,200.0 149.0,200.0 H159.0 Q159.0,200.0 159.0,200.0 V200.0 Z" class="t0"><title>word 7: 0.000</title></path>
-<path d="M165.0,200.0 V200.0 Q165.0,200.0 165.0,200.0 H175.0 Q175.0,200.0 175.0,200.0 V200.0 Z" class="t0"><title>word 8: 0.000</title></path>
-<path d="M181.0,200.0 V200.0 Q181.0,200.0 181.0,200.0 H191.0 Q191.0,200.0 191.0,200.0 V200.0 Z" class="t0"><title>word 9: 0.000</title></path>
-<path d="M197.0,200.0 V200.0 Q197.0,200.0 197.0,200.0 H207.0 Q207.0,200.0 207.0,200.0 V200.0 Z" class="t0"><title>word 10: 0.000</title></path>
-<path d="M213.0,200.0 V200.0 Q213.0,200.0 213.0,200.0 H223.0 Q223.0,200.0 223.0,200.0 V200.0 Z" class="t0"><title>word 11: 0.000</title></path>
-<path d="M229.0,200.0 V200.0 Q229.0,200.0 229.0,200.0 H239.0 Q239.0,200.0 239.0,200.0 V200.0 Z" class="t0"><title>word 12: 0.000</title></path>
-<path d="M245.0,200.0 V200.0 Q245.0,200.0 245.0,200.0 H255.0 Q255.0,200.0 255.0,200.0 V200.0 Z" class="t0"><title>word 13: 0.000</title></path>
-<path d="M261.0,200.0 V200.0 Q261.0,200.0 261.0,200.0 H271.0 Q271.0,200.0 271.0,200.0 V200.0 Z" class="t0"><title>word 14: 0.000</title></path>
-<path d="M277.0,200.0 V200.0 Q277.0,200.0 277.0,200.0 H287.0 Q287.0,200.0 287.0,200.0 V200.0 Z" class="t0"><title>word 15: 0.000</title></path>
-<path d="M293.0,200.0 V200.0 Q293.0,200.0 293.0,200.0 H303.0 Q303.0,200.0 303.0,200.0 V200.0 Z" class="t0"><title>word 16: 0.000</title></path>
-<path d="M309.0,200.0 V200.0 Q309.0,200.0 309.0,200.0 H319.0 Q319.0,200.0 319.0,200.0 V200.0 Z" class="t0"><title>word 17: 0.000</title></path>
-<path d="M325.0,200.0 V200.0 Q325.0,200.0 325.0,200.0 H335.0 Q335.0,200.0 335.0,200.0 V200.0 Z" class="t0"><title>word 18: 0.000</title></path>
-<path d="M341.0,200.0 V200.0 Q341.0,200.0 341.0,200.0 H351.0 Q351.0,200.0 351.0,200.0 V200.0 Z" class="t0"><title>word 19: 0.000</title></path>
-<path d="M357.0,200.0 V200.0 Q357.0,200.0 357.0,200.0 H367.0 Q367.0,200.0 367.0,200.0 V200.0 Z" class="t0"><title>word 20: 0.000</title></path>
-<line x1="50.0" y1="200.0" x2="370.0" y2="200.0" class="axis"/>
-<text x="210.0" y="220.0" text-anchor="middle" class="muted" style="font-size:12px">20 words, from most to least probable</text>
-<text x="390.0" y="22.0" text-anchor="start" class="ink" style="font-weight:600">η = 1: a flat topic</text>
-<text x="390.0" y="40.0" text-anchor="start" class="muted" style="font-size:12px">the top word has 26%; the rest is spread out</text>
-<line x1="420.0" y1="200.0" x2="740.0" y2="200.0" class="grid"/>
-<text x="414.0" y="204.0" text-anchor="end" class="muted" style="font-size:11px">0</text>
-<line x1="420.0" y1="163.9" x2="740.0" y2="163.9" class="grid"/>
-<text x="414.0" y="167.9" text-anchor="end" class="muted" style="font-size:11px">0.25</text>
-<line x1="420.0" y1="127.8" x2="740.0" y2="127.8" class="grid"/>
-<text x="414.0" y="131.8" text-anchor="end" class="muted" style="font-size:11px">0.5</text>
-<line x1="420.0" y1="91.7" x2="740.0" y2="91.7" class="grid"/>
-<text x="414.0" y="95.7" text-anchor="end" class="muted" style="font-size:11px">0.75</text>
-<path d="M423.0,200.0 V166.3 Q423.0,162.3 427.0,162.3 H429.0 Q433.0,162.3 433.0,166.3 V200.0 Z" class="t0"><title>word 1: 0.261</title></path>
-<path d="M439.0,200.0 V183.9 Q439.0,179.9 443.0,179.9 H445.0 Q449.0,179.9 449.0,183.9 V200.0 Z" class="t0"><title>word 2: 0.139</title></path>
-<path d="M455.0,200.0 V190.9 Q455.0,186.9 459.0,186.9 H461.0 Q465.0,186.9 465.0,190.9 V200.0 Z" class="t0"><title>word 3: 0.090</title></path>
-<path d="M471.0,200.0 V192.4 Q471.0,188.4 475.0,188.4 H477.0 Q481.0,188.4 481.0,192.4 V200.0 Z" class="t0"><title>word 4: 0.080</title></path>
-<path d="M487.0,200.0 V193.9 Q487.0,189.9 491.0,189.9 H493.0 Q497.0,189.9 497.0,193.9 V200.0 Z" class="t0"><title>word 5: 0.070</title></path>
-<path d="M503.0,200.0 V194.5 Q503.0,190.5 507.0,190.5 H509.0 Q513.0,190.5 513.0,194.5 V200.0 Z" class="t0"><title>word 6: 0.066</title></path>
-<path d="M519.0,200.0 V196.5 Q519.0,192.5 523.0,192.5 H525.0 Q529.0,192.5 529.0,196.5 V200.0 Z" class="t0"><title>word 7: 0.052</title></path>
-<path d="M535.0,200.0 V196.8 Q535.0,192.8 539.0,192.8 H541.0 Q545.0,192.8 545.0,196.8 V200.0 Z" class="t0"><title>word 8: 0.050</title></path>
-<path d="M551.0,200.0 V198.3 Q551.0,194.3 555.0,194.3 H557.0 Q561.0,194.3 561.0,198.3 V200.0 Z" class="t0"><title>word 9: 0.039</title></path>
-<path d="M567.0,200.0 V199.0 Q567.0,195.0 571.0,195.0 H573.0 Q577.0,195.0 577.0,199.0 V200.0 Z" class="t0"><title>word 10: 0.034</title></path>
-<path d="M583.0,200.0 V200.0 Q583.0,197.1 585.9,197.1 H590.1 Q593.0,197.1 593.0,200.0 V200.0 Z" class="t0"><title>word 11: 0.020</title></path>
-<path d="M599.0,200.0 V200.0 Q599.0,197.2 601.8,197.2 H606.2 Q609.0,197.2 609.0,200.0 V200.0 Z" class="t0"><title>word 12: 0.020</title></path>
-<path d="M615.0,200.0 V200.0 Q615.0,197.2 617.8,197.2 H622.2 Q625.0,197.2 625.0,200.0 V200.0 Z" class="t0"><title>word 13: 0.019</title></path>
-<path d="M631.0,200.0 V200.0 Q631.0,197.4 633.6,197.4 H638.4 Q641.0,197.4 641.0,200.0 V200.0 Z" class="t0"><title>word 14: 0.018</title></path>
-<path d="M647.0,200.0 V200.0 Q647.0,198.0 649.0,198.0 H655.0 Q657.0,198.0 657.0,200.0 V200.0 Z" class="t0"><title>word 15: 0.014</title></path>
-<path d="M663.0,200.0 V200.0 Q663.0,198.7 664.3,198.7 H671.7 Q673.0,198.7 673.0,200.0 V200.0 Z" class="t0"><title>word 16: 0.009</title></path>
-<path d="M679.0,200.0 V200.0 Q679.0,198.8 680.2,198.8 H687.8 Q689.0,198.8 689.0,200.0 V200.0 Z" class="t0"><title>word 17: 0.008</title></path>
-<path d="M695.0,200.0 V200.0 Q695.0,199.1 695.9,199.1 H704.1 Q705.0,199.1 705.0,200.0 V200.0 Z" class="t0"><title>word 18: 0.006</title></path>
-<path d="M711.0,200.0 V200.0 Q711.0,199.5 711.5,199.5 H720.5 Q721.0,199.5 721.0,200.0 V200.0 Z" class="t0"><title>word 19: 0.003</title></path>
-<path d="M727.0,200.0 V200.0 Q727.0,199.8 727.2,199.8 H736.8 Q737.0,199.8 737.0,200.0 V200.0 Z" class="t0"><title>word 20: 0.001</title></path>
-<line x1="420.0" y1="200.0" x2="740.0" y2="200.0" class="axis"/>
-<text x="580.0" y="220.0" text-anchor="middle" class="muted" style="font-size:12px">20 words, from most to least probable</text>
+<text x="20.0" y="26.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">η = 0.05: a sharp topic</text>
+<text x="20.0" y="50.0" text-anchor="start" class="muted" style="font-size:15px">one word takes 84%</text>
+<line x1="56.0" y1="236.0" x2="356.0" y2="236.0" class="grid"/>
+<text x="48.0" y="241.0" text-anchor="end" class="muted" style="font-size:14px">0</text>
+<line x1="56.0" y1="194.3" x2="356.0" y2="194.3" class="grid"/>
+<text x="48.0" y="199.3" text-anchor="end" class="muted" style="font-size:14px">0.25</text>
+<line x1="56.0" y1="152.7" x2="356.0" y2="152.7" class="grid"/>
+<text x="48.0" y="157.7" text-anchor="end" class="muted" style="font-size:14px">0.5</text>
+<line x1="56.0" y1="111.0" x2="356.0" y2="111.0" class="grid"/>
+<text x="48.0" y="116.0" text-anchor="end" class="muted" style="font-size:14px">0.75</text>
+<path d="M58.0,236.0 V100.7 Q58.0,96.7 62.0,96.7 H65.0 Q69.0,96.7 69.0,100.7 V236.0 Z" class="t0"><title>word 1: 0.836</title></path>
+<path d="M73.0,236.0 V216.8 Q73.0,212.8 77.0,212.8 H80.0 Q84.0,212.8 84.0,216.8 V236.0 Z" class="t0"><title>word 2: 0.139</title></path>
+<path d="M88.0,236.0 V236.0 Q88.0,232.2 91.8,232.2 H95.2 Q99.0,232.2 99.0,236.0 V236.0 Z" class="t0"><title>word 3: 0.023</title></path>
+<path d="M103.0,236.0 V236.0 Q103.0,235.8 103.2,235.8 H113.8 Q114.0,235.8 114.0,236.0 V236.0 Z" class="t0"><title>word 4: 0.001</title></path>
+<path d="M118.0,236.0 V236.0 Q118.0,235.8 118.2,235.8 H128.8 Q129.0,235.8 129.0,236.0 V236.0 Z" class="t0"><title>word 5: 0.001</title></path>
+<path d="M133.0,236.0 V236.0 Q133.0,236.0 133.0,236.0 H144.0 Q144.0,236.0 144.0,236.0 V236.0 Z" class="t0"><title>word 6: 0.000</title></path>
+<path d="M148.0,236.0 V236.0 Q148.0,236.0 148.0,236.0 H159.0 Q159.0,236.0 159.0,236.0 V236.0 Z" class="t0"><title>word 7: 0.000</title></path>
+<path d="M163.0,236.0 V236.0 Q163.0,236.0 163.0,236.0 H174.0 Q174.0,236.0 174.0,236.0 V236.0 Z" class="t0"><title>word 8: 0.000</title></path>
+<path d="M178.0,236.0 V236.0 Q178.0,236.0 178.0,236.0 H189.0 Q189.0,236.0 189.0,236.0 V236.0 Z" class="t0"><title>word 9: 0.000</title></path>
+<path d="M193.0,236.0 V236.0 Q193.0,236.0 193.0,236.0 H204.0 Q204.0,236.0 204.0,236.0 V236.0 Z" class="t0"><title>word 10: 0.000</title></path>
+<path d="M208.0,236.0 V236.0 Q208.0,236.0 208.0,236.0 H219.0 Q219.0,236.0 219.0,236.0 V236.0 Z" class="t0"><title>word 11: 0.000</title></path>
+<path d="M223.0,236.0 V236.0 Q223.0,236.0 223.0,236.0 H234.0 Q234.0,236.0 234.0,236.0 V236.0 Z" class="t0"><title>word 12: 0.000</title></path>
+<path d="M238.0,236.0 V236.0 Q238.0,236.0 238.0,236.0 H249.0 Q249.0,236.0 249.0,236.0 V236.0 Z" class="t0"><title>word 13: 0.000</title></path>
+<path d="M253.0,236.0 V236.0 Q253.0,236.0 253.0,236.0 H264.0 Q264.0,236.0 264.0,236.0 V236.0 Z" class="t0"><title>word 14: 0.000</title></path>
+<path d="M268.0,236.0 V236.0 Q268.0,236.0 268.0,236.0 H279.0 Q279.0,236.0 279.0,236.0 V236.0 Z" class="t0"><title>word 15: 0.000</title></path>
+<path d="M283.0,236.0 V236.0 Q283.0,236.0 283.0,236.0 H294.0 Q294.0,236.0 294.0,236.0 V236.0 Z" class="t0"><title>word 16: 0.000</title></path>
+<path d="M298.0,236.0 V236.0 Q298.0,236.0 298.0,236.0 H309.0 Q309.0,236.0 309.0,236.0 V236.0 Z" class="t0"><title>word 17: 0.000</title></path>
+<path d="M313.0,236.0 V236.0 Q313.0,236.0 313.0,236.0 H324.0 Q324.0,236.0 324.0,236.0 V236.0 Z" class="t0"><title>word 18: 0.000</title></path>
+<path d="M328.0,236.0 V236.0 Q328.0,236.0 328.0,236.0 H339.0 Q339.0,236.0 339.0,236.0 V236.0 Z" class="t0"><title>word 19: 0.000</title></path>
+<path d="M343.0,236.0 V236.0 Q343.0,236.0 343.0,236.0 H354.0 Q354.0,236.0 354.0,236.0 V236.0 Z" class="t0"><title>word 20: 0.000</title></path>
+<line x1="56.0" y1="236.0" x2="356.0" y2="236.0" class="axis"/>
+<text x="206.0" y="262.0" text-anchor="middle" class="muted" style="font-size:15px">20 words, most to least probable</text>
+<text x="400.0" y="26.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">η = 1: a flat topic</text>
+<text x="400.0" y="50.0" text-anchor="start" class="muted" style="font-size:15px">the top word takes 26%</text>
+<line x1="436.0" y1="236.0" x2="736.0" y2="236.0" class="grid"/>
+<text x="428.0" y="241.0" text-anchor="end" class="muted" style="font-size:14px">0</text>
+<line x1="436.0" y1="194.3" x2="736.0" y2="194.3" class="grid"/>
+<text x="428.0" y="199.3" text-anchor="end" class="muted" style="font-size:14px">0.25</text>
+<line x1="436.0" y1="152.7" x2="736.0" y2="152.7" class="grid"/>
+<text x="428.0" y="157.7" text-anchor="end" class="muted" style="font-size:14px">0.5</text>
+<line x1="436.0" y1="111.0" x2="736.0" y2="111.0" class="grid"/>
+<text x="428.0" y="116.0" text-anchor="end" class="muted" style="font-size:14px">0.75</text>
+<path d="M438.0,236.0 V196.5 Q438.0,192.5 442.0,192.5 H445.0 Q449.0,192.5 449.0,196.5 V236.0 Z" class="t0"><title>word 1: 0.261</title></path>
+<path d="M453.0,236.0 V216.8 Q453.0,212.8 457.0,212.8 H460.0 Q464.0,212.8 464.0,216.8 V236.0 Z" class="t0"><title>word 2: 0.139</title></path>
+<path d="M468.0,236.0 V224.9 Q468.0,220.9 472.0,220.9 H475.0 Q479.0,220.9 479.0,224.9 V236.0 Z" class="t0"><title>word 3: 0.090</title></path>
+<path d="M483.0,236.0 V226.7 Q483.0,222.7 487.0,222.7 H490.0 Q494.0,222.7 494.0,226.7 V236.0 Z" class="t0"><title>word 4: 0.080</title></path>
+<path d="M498.0,236.0 V228.4 Q498.0,224.4 502.0,224.4 H505.0 Q509.0,224.4 509.0,228.4 V236.0 Z" class="t0"><title>word 5: 0.070</title></path>
+<path d="M513.0,236.0 V229.0 Q513.0,225.0 517.0,225.0 H520.0 Q524.0,225.0 524.0,229.0 V236.0 Z" class="t0"><title>word 6: 0.066</title></path>
+<path d="M528.0,236.0 V231.4 Q528.0,227.4 532.0,227.4 H535.0 Q539.0,227.4 539.0,231.4 V236.0 Z" class="t0"><title>word 7: 0.052</title></path>
+<path d="M543.0,236.0 V231.7 Q543.0,227.7 547.0,227.7 H550.0 Q554.0,227.7 554.0,231.7 V236.0 Z" class="t0"><title>word 8: 0.050</title></path>
+<path d="M558.0,236.0 V233.5 Q558.0,229.5 562.0,229.5 H565.0 Q569.0,229.5 569.0,233.5 V236.0 Z" class="t0"><title>word 9: 0.039</title></path>
+<path d="M573.0,236.0 V234.3 Q573.0,230.3 577.0,230.3 H580.0 Q584.0,230.3 584.0,234.3 V236.0 Z" class="t0"><title>word 10: 0.034</title></path>
+<path d="M588.0,236.0 V236.0 Q588.0,232.6 591.4,232.6 H595.6 Q599.0,232.6 599.0,236.0 V236.0 Z" class="t0"><title>word 11: 0.020</title></path>
+<path d="M603.0,236.0 V236.0 Q603.0,232.7 606.3,232.7 H610.7 Q614.0,232.7 614.0,236.0 V236.0 Z" class="t0"><title>word 12: 0.020</title></path>
+<path d="M618.0,236.0 V236.0 Q618.0,232.8 621.2,232.8 H625.8 Q629.0,232.8 629.0,236.0 V236.0 Z" class="t0"><title>word 13: 0.019</title></path>
+<path d="M633.0,236.0 V236.0 Q633.0,233.0 636.0,233.0 H641.0 Q644.0,233.0 644.0,236.0 V236.0 Z" class="t0"><title>word 14: 0.018</title></path>
+<path d="M648.0,236.0 V236.0 Q648.0,233.7 650.3,233.7 H656.7 Q659.0,233.7 659.0,236.0 V236.0 Z" class="t0"><title>word 15: 0.014</title></path>
+<path d="M663.0,236.0 V236.0 Q663.0,234.5 664.5,234.5 H672.5 Q674.0,234.5 674.0,236.0 V236.0 Z" class="t0"><title>word 16: 0.009</title></path>
+<path d="M678.0,236.0 V236.0 Q678.0,234.7 679.3,234.7 H687.7 Q689.0,234.7 689.0,236.0 V236.0 Z" class="t0"><title>word 17: 0.008</title></path>
+<path d="M693.0,236.0 V236.0 Q693.0,234.9 694.1,234.9 H702.9 Q704.0,234.9 704.0,236.0 V236.0 Z" class="t0"><title>word 18: 0.006</title></path>
+<path d="M708.0,236.0 V236.0 Q708.0,235.5 708.5,235.5 H718.5 Q719.0,235.5 719.0,236.0 V236.0 Z" class="t0"><title>word 19: 0.003</title></path>
+<path d="M723.0,236.0 V236.0 Q723.0,235.8 723.2,235.8 H733.8 Q734.0,235.8 734.0,236.0 V236.0 Z" class="t0"><title>word 20: 0.001</title></path>
+<line x1="436.0" y1="236.0" x2="736.0" y2="236.0" class="axis"/>
+<text x="586.0" y="262.0" text-anchor="middle" class="muted" style="font-size:15px">20 words, most to least probable</text>
 </svg>

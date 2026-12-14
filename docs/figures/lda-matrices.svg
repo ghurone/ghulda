@@ -1,194 +1,150 @@
-<svg class="gf" viewBox="0 0 788 438" role="img" xmlns="http://www.w3.org/2000/svg">
+<svg class="gf" viewBox="0 0 760 510" role="img" xmlns="http://www.w3.org/2000/svg">
 <title>The matrix view of LDA</title>
-<desc>Bottom right: how many times each of eight words appears in six tutorial texts. Bottom left: the topic mixture the model found for each text. Top right: the probability of each word in each topic. Multiplying a row of mixtures by the topic table predicts the words of that text.</desc>
-<text x="246.0" y="20.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">Topics × words: what each topic says (probabilities)</text>
-<text x="275.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">team</text>
-<text x="333.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">league</text>
-<text x="391.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">inflation</text>
-<text x="449.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">increase</text>
-<text x="507.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">fall</text>
-<text x="565.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">flu</text>
-<text x="623.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">disease</text>
-<text x="681.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">student</text>
-<text x="739.0" y="60.0" text-anchor="middle" class="muted" style="font-size:11.5px">school</text>
-<text x="238.0" y="86.0" text-anchor="end" class="muted" style="font-size:11.5px">economy</text>
-<rect x="247.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="71.0" width="56" height="22" rx="3" class="t0" fill-opacity="0.03"><title>economy, team: 0.002</title></rect>
-<rect x="305.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="71.0" width="56" height="22" rx="3" class="t0" fill-opacity="0.46"><title>economy, inflation: 0.030</title></rect>
-<rect x="421.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="71.0" width="56" height="22" rx="3" class="t0" fill-opacity="0.22"><title>economy, increase: 0.014</title></rect>
-<rect x="479.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="71.0" width="56" height="22" rx="3" class="t0" fill-opacity="0.43"><title>economy, fall: 0.028</title></rect>
-<rect x="537.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="71.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="71.0" width="56" height="22" rx="3" class="t0" fill-opacity="0.04"><title>economy, school: 0.002</title></rect>
-<text x="238.0" y="110.0" text-anchor="end" class="muted" style="font-size:11.5px">health</text>
-<rect x="247.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="95.0" width="56" height="22" rx="3" class="t1" fill-opacity="0.08"><title>health, team: 0.005</title></rect>
-<rect x="305.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="95.0" width="56" height="22" rx="3" class="t1" fill-opacity="0.16"><title>health, fall: 0.010</title></rect>
-<rect x="537.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="537.0" y="95.0" width="56" height="22" rx="3" class="t1" fill-opacity="0.18"><title>health, flu: 0.012</title></rect>
-<rect x="595.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="95.0" width="56" height="22" rx="3" class="t1" fill-opacity="0.20"><title>health, disease: 0.013</title></rect>
-<rect x="653.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="95.0" width="56" height="22" rx="3" class="t1" fill-opacity="0.02"><title>health, student: 0.001</title></rect>
-<rect x="711.0" y="95.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="95.0" width="56" height="22" rx="3" class="t1" fill-opacity="0.13"><title>health, school: 0.009</title></rect>
-<text x="238.0" y="134.0" text-anchor="end" class="muted" style="font-size:11.5px">football</text>
-<rect x="247.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="119.0" width="56" height="22" rx="3" class="t2" fill-opacity="0.75"><title>football, team: 0.049</title></rect>
-<rect x="305.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="305.0" y="119.0" width="56" height="22" rx="3" class="t2" fill-opacity="0.46"><title>football, league: 0.030</title></rect>
-<rect x="363.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="119.0" width="56" height="22" rx="3" class="t2" fill-opacity="0.04"><title>football, fall: 0.002</title></rect>
-<rect x="537.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="119.0" width="56" height="22" rx="3" class="t2" fill-opacity="0.02"><title>football, student: 0.001</title></rect>
-<rect x="711.0" y="119.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="119.0" width="56" height="22" rx="3" class="t2" fill-opacity="0.04"><title>football, school: 0.003</title></rect>
-<text x="238.0" y="158.0" text-anchor="end" class="muted" style="font-size:11.5px">education</text>
-<rect x="247.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="143.0" width="56" height="22" rx="3" class="t3" fill-opacity="0.03"><title>education, team: 0.002</title></rect>
-<rect x="305.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="143.0" width="56" height="22" rx="3" class="t3" fill-opacity="0.03"><title>education, fall: 0.002</title></rect>
-<rect x="537.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="143.0" width="56" height="22" rx="3" class="t3" fill-opacity="1.00"><title>education, student: 0.065</title></rect>
-<rect x="711.0" y="143.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="143.0" width="56" height="22" rx="3" class="t3" fill-opacity="0.84"><title>education, school: 0.054</title></rect>
-<text x="20.0" y="192.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">Texts × topics: mixtures</text>
-<circle cx="109.0" cy="222.0" r="5" class="t0"/>
-<circle cx="135.0" cy="222.0" r="5" class="t1"/>
-<circle cx="161.0" cy="222.0" r="5" class="t2"/>
-<circle cx="187.0" cy="222.0" r="5" class="t3"/>
-<text x="20.0" y="252.0" text-anchor="start" class="muted" style="font-size:11.5px">text 0</text>
-<rect x="97.0" y="237.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="123.0" y="237.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="149.0" y="237.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="149.0" y="237.0" width="24" height="22" rx="3" class="t2" fill-opacity="1.00"><title>text 0, football: 1.00</title></rect>
-<rect x="175.0" y="237.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<text x="20.0" y="276.0" text-anchor="start" class="muted" style="font-size:11.5px">text 15</text>
-<rect x="97.0" y="261.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="97.0" y="261.0" width="24" height="22" rx="3" class="t0" fill-opacity="1.00"><title>text 15, economy: 1.00</title></rect>
-<rect x="123.0" y="261.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="149.0" y="261.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="175.0" y="261.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<text x="20.0" y="300.0" text-anchor="start" class="muted" style="font-size:11.5px">text 30</text>
-<rect x="97.0" y="285.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="123.0" y="285.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="123.0" y="285.0" width="24" height="22" rx="3" class="t1" fill-opacity="1.00"><title>text 30, health: 1.00</title></rect>
-<rect x="149.0" y="285.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="175.0" y="285.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<text x="20.0" y="324.0" text-anchor="start" class="muted" style="font-size:11.5px">text 45</text>
-<rect x="97.0" y="309.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="123.0" y="309.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="149.0" y="309.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="175.0" y="309.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="175.0" y="309.0" width="24" height="22" rx="3" class="t3" fill-opacity="1.00"><title>text 45, education: 1.00</title></rect>
-<text x="20.0" y="348.0" text-anchor="start" class="muted" style="font-size:11.5px">text 56</text>
-<rect x="97.0" y="333.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="97.0" y="333.0" width="24" height="22" rx="3" class="t0" fill-opacity="0.61"><title>text 56, economy: 0.61</title></rect>
-<rect x="123.0" y="333.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="149.0" y="333.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="175.0" y="333.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="175.0" y="333.0" width="24" height="22" rx="3" class="t3" fill-opacity="0.39"><title>text 56, education: 0.39</title></rect>
-<text x="20.0" y="372.0" text-anchor="start" class="muted" style="font-size:11.5px">text 99</text>
-<rect x="97.0" y="357.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="97.0" y="357.0" width="24" height="22" rx="3" class="t0" fill-opacity="0.50"><title>text 99, economy: 0.50</title></rect>
-<rect x="123.0" y="357.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="123.0" y="357.0" width="24" height="22" rx="3" class="t1" fill-opacity="0.50"><title>text 99, health: 0.50</title></rect>
-<rect x="149.0" y="357.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<rect x="175.0" y="357.0" width="24.0" height="22.0" rx="3" class="neutral"/>
-<text x="246.0" y="192.0" text-anchor="start" class="ink" style="font-size:12px;font-weight:600">Texts × words: word counts (what we observe)</text>
-<rect x="247.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="237.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="275.0" y="252.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="305.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="305.0" y="237.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="333.0" y="252.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="363.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="537.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="237.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="305.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="261.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="391.0" y="276.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="421.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="261.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="449.0" y="276.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="479.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="537.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="261.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="305.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="537.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="537.0" y="285.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="565.0" y="300.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="595.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="285.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="305.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="537.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="309.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="309.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="739.0" y="324.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="247.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="305.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="333.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="449.0" y="348.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="479.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="537.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="653.0" y="333.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="681.0" y="348.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="711.0" y="333.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="247.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="305.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="363.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="421.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="479.0" y="357.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.95"/>
-<text x="507.0" y="372.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">2</text>
-<rect x="537.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="595.0" y="357.0" width="56" height="22" rx="3" class="dot-strong" fill-opacity="0.65"/>
-<text x="623.0" y="372.0" text-anchor="middle" class="on-fill" style="font-size:11.5px;font-weight:600">1</text>
-<rect x="653.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<rect x="711.0" y="357.0" width="56.0" height="22.0" rx="3" class="neutral"/>
-<text x="223.0" y="314.0" text-anchor="middle" class="ink" style="font-size:20px">×</text>
-<text x="507.0" y="420.0" text-anchor="middle" class="muted" style="font-size:12px">≈ predicted by: (row of mixtures) × (topic table)</text>
+<desc>Bottom right: how many times each of seven words appears in five tutorial texts. Bottom left: the topic mixture the model found for each text. Top right: the probability of each word in each topic. A text&#x27;s row of mixtures times the topic table predicts its word counts.</desc>
+<text x="276.0" y="24.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">Topics × words: probabilities</text>
+<text x="309.0" y="76.0" text-anchor="middle" class="muted" style="font-size:14px">team</text>
+<text x="375.0" y="76.0" text-anchor="middle" class="muted" style="font-size:14px">league</text>
+<text x="441.0" y="76.0" text-anchor="middle" class="muted" style="font-size:14px">inflation</text>
+<text x="507.0" y="76.0" text-anchor="middle" class="muted" style="font-size:14px">increase</text>
+<text x="573.0" y="76.0" text-anchor="middle" class="muted" style="font-size:14px">flu</text>
+<text x="639.0" y="76.0" text-anchor="middle" class="muted" style="font-size:14px">school</text>
+<text x="705.0" y="76.0" text-anchor="middle" class="muted" style="font-size:14px">student</text>
+<text x="266.0" y="108.0" text-anchor="end" class="muted" style="font-size:15px">economy</text>
+<rect x="277.0" y="89.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="89.0" width="64.0" height="28.0" rx="3" class="t0" fill-opacity="0.03"><title>economy, team: 0.002</title></rect>
+<rect x="343.0" y="89.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="89.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="89.0" width="64.0" height="28.0" rx="3" class="t0" fill-opacity="0.46"><title>economy, inflation: 0.030</title></rect>
+<rect x="475.0" y="89.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="89.0" width="64.0" height="28.0" rx="3" class="t0" fill-opacity="0.22"><title>economy, increase: 0.014</title></rect>
+<rect x="541.0" y="89.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="89.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="89.0" width="64.0" height="28.0" rx="3" class="t0" fill-opacity="0.04"><title>economy, school: 0.002</title></rect>
+<rect x="673.0" y="89.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<text x="266.0" y="138.0" text-anchor="end" class="muted" style="font-size:15px">health</text>
+<rect x="277.0" y="119.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="119.0" width="64.0" height="28.0" rx="3" class="t1" fill-opacity="0.08"><title>health, team: 0.005</title></rect>
+<rect x="343.0" y="119.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="119.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="119.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="541.0" y="119.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="541.0" y="119.0" width="64.0" height="28.0" rx="3" class="t1" fill-opacity="0.18"><title>health, flu: 0.012</title></rect>
+<rect x="607.0" y="119.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="119.0" width="64.0" height="28.0" rx="3" class="t1" fill-opacity="0.13"><title>health, school: 0.009</title></rect>
+<rect x="673.0" y="119.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="673.0" y="119.0" width="64.0" height="28.0" rx="3" class="t1" fill-opacity="0.02"><title>health, student: 0.001</title></rect>
+<text x="266.0" y="168.0" text-anchor="end" class="muted" style="font-size:15px">football</text>
+<rect x="277.0" y="149.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="149.0" width="64.0" height="28.0" rx="3" class="t2" fill-opacity="0.75"><title>football, team: 0.049</title></rect>
+<rect x="343.0" y="149.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="343.0" y="149.0" width="64.0" height="28.0" rx="3" class="t2" fill-opacity="0.46"><title>football, league: 0.030</title></rect>
+<rect x="409.0" y="149.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="149.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="541.0" y="149.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="149.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="149.0" width="64.0" height="28.0" rx="3" class="t2" fill-opacity="0.04"><title>football, school: 0.003</title></rect>
+<rect x="673.0" y="149.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="673.0" y="149.0" width="64.0" height="28.0" rx="3" class="t2" fill-opacity="0.02"><title>football, student: 0.001</title></rect>
+<text x="266.0" y="198.0" text-anchor="end" class="muted" style="font-size:15px">education</text>
+<rect x="277.0" y="179.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="179.0" width="64.0" height="28.0" rx="3" class="t3" fill-opacity="0.03"><title>education, team: 0.002</title></rect>
+<rect x="343.0" y="179.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="179.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="179.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="541.0" y="179.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="179.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="179.0" width="64.0" height="28.0" rx="3" class="t3" fill-opacity="0.84"><title>education, school: 0.054</title></rect>
+<rect x="673.0" y="179.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="673.0" y="179.0" width="64.0" height="28.0" rx="3" class="t3" fill-opacity="1.00"><title>education, student: 0.065</title></rect>
+<text x="20.0" y="248.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">Texts × topics</text>
+<text x="20.0" y="270.0" text-anchor="start" class="muted" style="font-size:15px">mixtures</text>
+<circle cx="115.0" cy="288.0" r="6" class="t0"/>
+<circle cx="145.0" cy="288.0" r="6" class="t1"/>
+<circle cx="175.0" cy="288.0" r="6" class="t2"/>
+<circle cx="205.0" cy="288.0" r="6" class="t3"/>
+<text x="20.0" y="320.0" text-anchor="start" class="muted" style="font-size:15px">text 0</text>
+<rect x="101.0" y="301.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="131.0" y="301.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="161.0" y="301.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="161.0" y="301.0" width="28.0" height="28.0" rx="3" class="t2" fill-opacity="1.00"><title>text 0, football: 1.00</title></rect>
+<rect x="191.0" y="301.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<text x="20.0" y="350.0" text-anchor="start" class="muted" style="font-size:15px">text 15</text>
+<rect x="101.0" y="331.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="101.0" y="331.0" width="28.0" height="28.0" rx="3" class="t0" fill-opacity="1.00"><title>text 15, economy: 1.00</title></rect>
+<rect x="131.0" y="331.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="161.0" y="331.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="191.0" y="331.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<text x="20.0" y="380.0" text-anchor="start" class="muted" style="font-size:15px">text 30</text>
+<rect x="101.0" y="361.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="131.0" y="361.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="131.0" y="361.0" width="28.0" height="28.0" rx="3" class="t1" fill-opacity="1.00"><title>text 30, health: 1.00</title></rect>
+<rect x="161.0" y="361.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="191.0" y="361.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<text x="20.0" y="410.0" text-anchor="start" class="muted" style="font-size:15px">text 45</text>
+<rect x="101.0" y="391.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="131.0" y="391.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="161.0" y="391.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="191.0" y="391.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="191.0" y="391.0" width="28.0" height="28.0" rx="3" class="t3" fill-opacity="1.00"><title>text 45, education: 1.00</title></rect>
+<text x="20.0" y="440.0" text-anchor="start" class="muted" style="font-size:15px">text 56</text>
+<rect x="101.0" y="421.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="101.0" y="421.0" width="28.0" height="28.0" rx="3" class="t0" fill-opacity="0.61"><title>text 56, economy: 0.61</title></rect>
+<rect x="131.0" y="421.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="161.0" y="421.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="191.0" y="421.0" width="28.0" height="28.0" rx="3" class="neutral"/>
+<rect x="191.0" y="421.0" width="28.0" height="28.0" rx="3" class="t3" fill-opacity="0.39"><title>text 56, education: 0.39</title></rect>
+<text x="276.0" y="248.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">Texts × words: counts (what we observe)</text>
+<rect x="277.0" y="301.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="301.0" width="64.0" height="28.0" rx="3" class="dot-strong"/>
+<text x="309.0" y="320.0" text-anchor="middle" class="on-ink" style="font-size:15px;font-weight:600">1</text>
+<rect x="343.0" y="301.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="343.0" y="301.0" width="64.0" height="28.0" rx="3" class="dot-strong"/>
+<text x="375.0" y="320.0" text-anchor="middle" class="on-ink" style="font-size:15px;font-weight:600">1</text>
+<rect x="409.0" y="301.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="301.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="541.0" y="301.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="301.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="673.0" y="301.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="331.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="343.0" y="331.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="331.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="331.0" width="64.0" height="28.0" rx="3" class="dot-strong"/>
+<text x="441.0" y="350.0" text-anchor="middle" class="on-ink" style="font-size:15px;font-weight:600">1</text>
+<rect x="475.0" y="331.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="331.0" width="64.0" height="28.0" rx="3" class="dot-strong"/>
+<text x="507.0" y="350.0" text-anchor="middle" class="on-ink" style="font-size:15px;font-weight:600">1</text>
+<rect x="541.0" y="331.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="331.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="673.0" y="331.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="361.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="343.0" y="361.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="361.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="361.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="541.0" y="361.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="541.0" y="361.0" width="64.0" height="28.0" rx="3" class="dot-strong"/>
+<text x="573.0" y="380.0" text-anchor="middle" class="on-ink" style="font-size:15px;font-weight:600">1</text>
+<rect x="607.0" y="361.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="673.0" y="361.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="391.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="343.0" y="391.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="391.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="391.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="541.0" y="391.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="391.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="391.0" width="64.0" height="28.0" rx="3" class="dot-strong"/>
+<text x="639.0" y="410.0" text-anchor="middle" class="on-ink" style="font-size:15px;font-weight:600">1</text>
+<rect x="673.0" y="391.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="277.0" y="421.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="343.0" y="421.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="409.0" y="421.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="421.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="475.0" y="421.0" width="64.0" height="28.0" rx="3" class="dot-strong"/>
+<text x="507.0" y="440.0" text-anchor="middle" class="on-ink" style="font-size:15px;font-weight:600">1</text>
+<rect x="541.0" y="421.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="607.0" y="421.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="673.0" y="421.0" width="64.0" height="28.0" rx="3" class="neutral"/>
+<rect x="673.0" y="421.0" width="64.0" height="28.0" rx="3" class="dot-strong"/>
+<text x="705.0" y="440.0" text-anchor="middle" class="on-ink" style="font-size:15px;font-weight:600">1</text>
+<text x="248.0" y="383.0" text-anchor="middle" class="ink" style="font-size:24px">×</text>
+<text x="276.0" y="484.0" text-anchor="start" class="muted" style="font-size:15px">≈ (a text&#x27;s row of mixtures) × (the topic table above)</text>
 </svg>
