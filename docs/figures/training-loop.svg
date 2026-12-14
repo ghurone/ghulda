@@ -1,0 +1,33 @@
+<svg class="gf" viewBox="0 0 760 400" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>How ghulda trains LDA</title>
+<desc>A loop over chunks of texts. For each chunk: find the topic mixture of each text with the topics held fixed; optionally move alpha; compute what the topics would be if the whole corpus looked like the chunk, and move the topics part of the way there, by the learning rate rho. In the tutorial a chunk is 20 texts, a pass is 6 chunks and training makes 100 passes.</desc>
+<rect x="40.0" y="30.0" width="300.0" height="104.0" rx="10" class="card"/>
+<text x="56.0" y="60.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">Take the next chunk</text>
+<text x="56.0" y="88.0" text-anchor="start" class="muted" style="font-size:15px">20 texts in the tutorial;</text>
+<text x="56.0" y="112.0" text-anchor="start" class="muted" style="font-size:15px">6 chunks make one pass</text>
+<rect x="420.0" y="30.0" width="300.0" height="104.0" rx="10" class="card"/>
+<text x="436.0" y="60.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">1. Inference</text>
+<text x="436.0" y="88.0" text-anchor="start" class="muted" style="font-size:15px">the mixture of each text,</text>
+<text x="436.0" y="112.0" text-anchor="start" class="muted" style="font-size:15px">with the topics held fixed</text>
+<rect x="40.0" y="230.0" width="300.0" height="104.0" rx="10" class="card"/>
+<text x="56.0" y="260.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">3. Update the topics</text>
+<text x="56.0" y="288.0" text-anchor="start" class="muted" style="font-size:15px">move them part of the</text>
+<text x="56.0" y="312.0" text-anchor="start" class="muted" style="font-size:15px">way, by the rate ρ</text>
+<rect x="420.0" y="230.0" width="300.0" height="104.0" rx="10" class="card"/>
+<text x="436.0" y="260.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">2. Learn alpha</text>
+<text x="436.0" y="288.0" text-anchor="start" class="muted" style="font-size:15px">one small step,</text>
+<text x="436.0" y="312.0" text-anchor="start" class="muted" style="font-size:15px">if alpha=&#x27;auto&#x27;</text>
+<line x1="340.0" y1="82.0" x2="414.0" y2="82.0" class="arrow"/>
+<line x1="414.0" y1="82.0" x2="408.0" y2="85.6" class="arrow"/>
+<line x1="414.0" y1="82.0" x2="408.0" y2="78.4" class="arrow"/>
+<line x1="570.0" y1="134.0" x2="570.0" y2="224.0" class="arrow"/>
+<line x1="570.0" y1="224.0" x2="566.4" y2="218.0" class="arrow"/>
+<line x1="570.0" y1="224.0" x2="573.6" y2="218.0" class="arrow"/>
+<line x1="420.0" y1="282.0" x2="346.0" y2="282.0" class="arrow"/>
+<line x1="346.0" y1="282.0" x2="352.0" y2="278.4" class="arrow"/>
+<line x1="346.0" y1="282.0" x2="352.0" y2="285.6" class="arrow"/>
+<line x1="190.0" y1="230.0" x2="190.0" y2="140.0" class="arrow"/>
+<line x1="190.0" y1="140.0" x2="193.6" y2="146.0" class="arrow"/>
+<line x1="190.0" y1="140.0" x2="186.4" y2="146.0" class="arrow"/>
+<text x="380.0" y="372.0" text-anchor="middle" class="muted" style="font-size:15px">new topics = (1 − ρ) × old topics + ρ × (topics this chunk suggests)</text>
+</svg>

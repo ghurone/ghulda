@@ -7,6 +7,10 @@ for all of them are at the end of the page.
 
 ## Topic models
 
+Blei, D. M. (2012). Probabilistic topic models. *Communications of the ACM*,
+55(4), 77-84.
+[doi:10.1145/2133806.2133826](https://doi.org/10.1145/2133806.2133826)
+
 Blei, D. M., Ng, A. Y. and Jordan, M. I. (2003). Latent Dirichlet Allocation.
 *Journal of Machine Learning Research*, 3, 993-1022.
 [jmlr.org](https://www.jmlr.org/papers/v3/blei03a.html)
@@ -122,6 +126,17 @@ et al. (2015), and the discussions on `c_v` in its issue tracker:
 ## BibTeX
 
 ```bibtex
+@article{blei2012probabilistic,
+  author  = {Blei, David M.},
+  title   = {Probabilistic Topic Models},
+  journal = {Communications of the ACM},
+  volume  = {55},
+  number  = {4},
+  pages   = {77--84},
+  year    = {2012},
+  doi     = {10.1145/2133806.2133826}
+}
+
 @article{blei2003lda,
   author  = {Blei, David M. and Ng, Andrew Y. and Jordan, Michael I.},
   title   = {Latent {D}irichlet Allocation},

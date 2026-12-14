@@ -1,0 +1,21 @@
+<svg class="gf" viewBox="0 0 760 190" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>The word intrusion test</title>
+<desc>Six words shown in random order: fan, inflation, team, club, league, player. Five are the top words of the tutorial&#x27;s football topic; inflation, a top word of the economy topic, is the intruder. When a topic is coherent, people find the intruder easily.</desc>
+<text x="20.0" y="28.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">Which word does not belong?</text>
+<rect x="20.0" y="52.0" width="59.6" height="48.0" rx="8" class="card"/>
+<text x="49.8" y="82.0" text-anchor="middle" class="ink" style="font-size:17px">fan</text>
+<rect x="93.6" y="52.0" width="118.7" height="48.0" rx="8" class="card-hi"/>
+<text x="152.9" y="82.0" text-anchor="middle" class="ink" style="font-size:17px">inflation</text>
+<rect x="226.3" y="52.0" width="69.4" height="48.0" rx="8" class="card"/>
+<text x="261.0" y="82.0" text-anchor="middle" class="ink" style="font-size:17px">team</text>
+<rect x="309.8" y="52.0" width="69.4" height="48.0" rx="8" class="card"/>
+<text x="344.5" y="82.0" text-anchor="middle" class="ink" style="font-size:17px">club</text>
+<rect x="393.2" y="52.0" width="89.2" height="48.0" rx="8" class="card"/>
+<text x="437.8" y="82.0" text-anchor="middle" class="ink" style="font-size:17px">league</text>
+<rect x="496.4" y="52.0" width="89.2" height="48.0" rx="8" class="card"/>
+<text x="540.9" y="82.0" text-anchor="middle" class="ink" style="font-size:17px">player</text>
+<line x1="152.9" y1="142.0" x2="152.9" y2="108.0" class="arrow"/>
+<line x1="152.9" y1="108.0" x2="156.6" y2="114.0" class="arrow"/>
+<line x1="152.9" y1="108.0" x2="149.3" y2="114.0" class="arrow"/>
+<text x="166.9" y="170.0" text-anchor="start" class="muted" style="font-size:15px">the intruder: a top word of the economy topic</text>
+</svg>

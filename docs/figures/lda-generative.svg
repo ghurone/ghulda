@@ -1,0 +1,97 @@
+<svg class="gf" viewBox="0 0 760 560" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>The story LDA tells</title>
+<desc>Two topics from the tutorial, economy and education, each a list of words with probabilities. Text 56 mixes them 61% economy and 39% education. To write each word, the story first picks a topic from the mixture, then a word from that topic.</desc>
+<text x="20.0" y="26.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">1. Topics: lists of words with probabilities</text>
+<rect x="20.0" y="52.0" width="12.0" height="12.0" rx="2" class="t0"/>
+<text x="40.0" y="64.0" text-anchor="start" class="ink" style="font-size:15px;font-weight:600">topic 0: economy</text>
+<text x="20.0" y="91.0" text-anchor="start" class="ink" style="font-size:15px">inflation</text>
+<path d="M150.0,79.0 H201.1 Q205.1,79.0 205.1,83.0 V89.0 Q205.1,93.0 201.1,93.0 H150.0 Z" class="t0"><title>inflation: 0.030</title></path>
+<text x="213.1" y="91.0" text-anchor="start" class="muted" style="font-size:14px">0.030</text>
+<text x="20.0" y="118.0" text-anchor="start" class="ink" style="font-size:15px">fall</text>
+<path d="M150.0,106.0 H197.6 Q201.6,106.0 201.6,110.0 V116.0 Q201.6,120.0 197.6,120.0 H150.0 Z" class="t0"><title>fall: 0.028</title></path>
+<text x="209.6" y="118.0" text-anchor="start" class="muted" style="font-size:14px">0.028</text>
+<text x="20.0" y="145.0" text-anchor="start" class="ink" style="font-size:15px">interest_rate</text>
+<path d="M150.0,133.0 H192.0 Q196.0,133.0 196.0,137.0 V143.0 Q196.0,147.0 192.0,147.0 H150.0 Z" class="t0"><title>interest_rate: 0.025</title></path>
+<text x="204.0" y="145.0" text-anchor="start" class="muted" style="font-size:14px">0.025</text>
+<text x="20.0" y="172.0" text-anchor="start" class="ink" style="font-size:15px">high</text>
+<path d="M150.0,160.0 H188.7 Q192.7,160.0 192.7,164.0 V170.0 Q192.7,174.0 188.7,174.0 H150.0 Z" class="t0"><title>high: 0.023</title></path>
+<text x="200.7" y="172.0" text-anchor="start" class="muted" style="font-size:14px">0.023</text>
+<text x="20.0" y="199.0" text-anchor="start" class="ink" style="font-size:15px">government</text>
+<path d="M150.0,187.0 H186.7 Q190.7,187.0 190.7,191.0 V197.0 Q190.7,201.0 186.7,201.0 H150.0 Z" class="t0"><title>government: 0.022</title></path>
+<text x="198.7" y="199.0" text-anchor="start" class="muted" style="font-size:14px">0.022</text>
+<rect x="400.0" y="52.0" width="12.0" height="12.0" rx="2" class="t3"/>
+<text x="420.0" y="64.0" text-anchor="start" class="ink" style="font-size:15px;font-weight:600">topic 3: education</text>
+<text x="400.0" y="91.0" text-anchor="start" class="ink" style="font-size:15px">student</text>
+<path d="M530.0,79.0 H646.0 Q650.0,79.0 650.0,83.0 V89.0 Q650.0,93.0 646.0,93.0 H530.0 Z" class="t3"><title>student: 0.065</title></path>
+<text x="658.0" y="91.0" text-anchor="start" class="muted" style="font-size:14px">0.065</text>
+<text x="400.0" y="118.0" text-anchor="start" class="ink" style="font-size:15px">school</text>
+<path d="M530.0,106.0 H626.5 Q630.5,106.0 630.5,110.0 V116.0 Q630.5,120.0 626.5,120.0 H530.0 Z" class="t3"><title>school: 0.054</title></path>
+<text x="638.5" y="118.0" text-anchor="start" class="muted" style="font-size:14px">0.054</text>
+<text x="400.0" y="145.0" text-anchor="start" class="ink" style="font-size:15px">teacher</text>
+<path d="M530.0,133.0 H616.5 Q620.5,133.0 620.5,137.0 V143.0 Q620.5,147.0 616.5,147.0 H530.0 Z" class="t3"><title>teacher: 0.049</title></path>
+<text x="628.5" y="145.0" text-anchor="start" class="muted" style="font-size:14px">0.049</text>
+<text x="400.0" y="172.0" text-anchor="start" class="ink" style="font-size:15px">university</text>
+<path d="M530.0,160.0 H576.3 Q580.3,160.0 580.3,164.0 V170.0 Q580.3,174.0 576.3,174.0 H530.0 Z" class="t3"><title>university: 0.027</title></path>
+<text x="588.3" y="172.0" text-anchor="start" class="muted" style="font-size:14px">0.027</text>
+<text x="400.0" y="199.0" text-anchor="start" class="ink" style="font-size:15px">class</text>
+<path d="M530.0,187.0 H560.0 Q564.0,187.0 564.0,191.0 V197.0 Q564.0,201.0 560.0,201.0 H530.0 Z" class="t3"><title>class: 0.018</title></path>
+<text x="572.0" y="199.0" text-anchor="start" class="muted" style="font-size:14px">0.018</text>
+<text x="20.0" y="270.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">2. A text: a mixture of topics</text>
+<text x="20.0" y="294.0" text-anchor="start" class="muted" style="font-size:15px">text 56</text>
+<rect x="20.0" y="310.0" width="182.2" height="34.0" rx="4" class="t0"><title>economy 61%</title></rect>
+<rect x="204.2" y="310.0" width="115.2" height="34.0" rx="4" class="t3"><title>education 39%</title></rect>
+<text x="30.0" y="333.0" text-anchor="start" class="on-fill" style="font-size:15px;font-weight:600">61% economy</text>
+<text x="213.2" y="333.0" text-anchor="start" class="on-fill-dark" style="font-size:15px;font-weight:600">39%</text>
+<text x="20.0" y="370.0" text-anchor="start" class="muted" style="font-size:15px">economy 61%, education 39%;</text>
+<text x="20.0" y="392.0" text-anchor="start" class="muted" style="font-size:15px">health and football 0.1% each</text>
+<text x="420.0" y="270.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">3. Each word: pick a topic,</text>
+<text x="420.0" y="292.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">then a word from that topic</text>
+<text x="420.0" y="326.0" text-anchor="start" class="muted" style="font-size:15px">word 1</text>
+<circle cx="496.0" cy="321.0" r="6" class="t0"/>
+<text x="508.0" y="326.0" text-anchor="start" class="muted" style="font-size:15px">economy</text>
+<line x1="602.0" y1="321.0" x2="624.0" y2="321.0" class="arrow"/>
+<line x1="624.0" y1="321.0" x2="618.0" y2="324.6" class="arrow"/>
+<line x1="624.0" y1="321.0" x2="618.0" y2="317.4" class="arrow"/>
+<text x="632.0" y="326.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">price</text>
+<text x="420.0" y="354.0" text-anchor="start" class="muted" style="font-size:15px">word 2</text>
+<circle cx="496.0" cy="349.0" r="6" class="t3"/>
+<text x="508.0" y="354.0" text-anchor="start" class="muted" style="font-size:15px">education</text>
+<line x1="602.0" y1="349.0" x2="624.0" y2="349.0" class="arrow"/>
+<line x1="624.0" y1="349.0" x2="618.0" y2="352.6" class="arrow"/>
+<line x1="624.0" y1="349.0" x2="618.0" y2="345.4" class="arrow"/>
+<text x="632.0" y="354.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">student</text>
+<text x="420.0" y="382.0" text-anchor="start" class="muted" style="font-size:15px">word 3</text>
+<circle cx="496.0" cy="377.0" r="6" class="t0"/>
+<text x="508.0" y="382.0" text-anchor="start" class="muted" style="font-size:15px">economy</text>
+<line x1="602.0" y1="377.0" x2="624.0" y2="377.0" class="arrow"/>
+<line x1="624.0" y1="377.0" x2="618.0" y2="380.6" class="arrow"/>
+<line x1="624.0" y1="377.0" x2="618.0" y2="373.4" class="arrow"/>
+<text x="632.0" y="382.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">high</text>
+<text x="420.0" y="410.0" text-anchor="start" class="muted" style="font-size:15px">word 4</text>
+<circle cx="496.0" cy="405.0" r="6" class="t3"/>
+<text x="508.0" y="410.0" text-anchor="start" class="muted" style="font-size:15px">education</text>
+<line x1="602.0" y1="405.0" x2="624.0" y2="405.0" class="arrow"/>
+<line x1="624.0" y1="405.0" x2="618.0" y2="408.6" class="arrow"/>
+<line x1="624.0" y1="405.0" x2="618.0" y2="401.4" class="arrow"/>
+<text x="632.0" y="410.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">university</text>
+<text x="420.0" y="438.0" text-anchor="start" class="muted" style="font-size:15px">word 5</text>
+<circle cx="496.0" cy="433.0" r="6" class="t0"/>
+<text x="508.0" y="438.0" text-anchor="start" class="muted" style="font-size:15px">economy</text>
+<line x1="602.0" y1="433.0" x2="624.0" y2="433.0" class="arrow"/>
+<line x1="624.0" y1="433.0" x2="618.0" y2="436.6" class="arrow"/>
+<line x1="624.0" y1="433.0" x2="618.0" y2="429.4" class="arrow"/>
+<text x="632.0" y="438.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">increase</text>
+<text x="420.0" y="466.0" text-anchor="start" class="muted" style="font-size:15px">word 6</text>
+<circle cx="496.0" cy="461.0" r="6" class="t3"/>
+<text x="508.0" y="466.0" text-anchor="start" class="muted" style="font-size:15px">education</text>
+<line x1="602.0" y1="461.0" x2="624.0" y2="461.0" class="arrow"/>
+<line x1="624.0" y1="461.0" x2="618.0" y2="464.6" class="arrow"/>
+<line x1="624.0" y1="461.0" x2="618.0" y2="457.4" class="arrow"/>
+<text x="632.0" y="466.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">rector</text>
+<text x="420.0" y="496.0" text-anchor="start" class="muted" style="font-size:15px">…until the text has its words</text>
+<line x1="330.0" y1="327.0" x2="404.0" y2="327.0" class="arrow"/>
+<line x1="404.0" y1="327.0" x2="398.0" y2="330.6" class="arrow"/>
+<line x1="404.0" y1="327.0" x2="398.0" y2="323.4" class="arrow"/>
+<text x="20.0" y="522.0" text-anchor="start" class="muted" style="font-size:14px">Text 56: &quot;University students protested against the higher price of the campus</text>
+<text x="20.0" y="544.0" text-anchor="start" class="muted" style="font-size:14px">restaurant. The rector promised to review the increase.&quot;</text>
+</svg>

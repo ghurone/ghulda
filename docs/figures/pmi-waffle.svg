@@ -1,0 +1,319 @@
+<svg class="gf" viewBox="0 0 760 342" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>How often hospital and patient share a window</title>
+<desc>The 302 ten-word windows of the tutorial, one square each. 16 contain both hospital and patient, 13 only hospital, 8 only patient and 265 neither. If the two words were independent, about 2.3 windows would contain both.</desc>
+<rect x="20.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="37.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="54.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="71.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="88.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="105.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="122.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="139.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="156.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="173.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="190.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="207.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="224.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="241.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="258.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="275.0" y="50.0" width="15.0" height="15.0" rx="2" class="pos"><title>both</title></rect>
+<rect x="292.0" y="50.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="309.0" y="50.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="326.0" y="50.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="343.0" y="50.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="20.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="37.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="54.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="71.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="88.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="105.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="122.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="139.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="156.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot"><title>only hospital</title></rect>
+<rect x="173.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot-faint"><title>only patient</title></rect>
+<rect x="190.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot-faint"><title>only patient</title></rect>
+<rect x="207.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot-faint"><title>only patient</title></rect>
+<rect x="224.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot-faint"><title>only patient</title></rect>
+<rect x="241.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot-faint"><title>only patient</title></rect>
+<rect x="258.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot-faint"><title>only patient</title></rect>
+<rect x="275.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot-faint"><title>only patient</title></rect>
+<rect x="292.0" y="67.0" width="15.0" height="15.0" rx="2" class="dot-faint"><title>only patient</title></rect>
+<rect x="309.0" y="67.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="67.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="67.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="84.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="101.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="118.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="135.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="152.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="169.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="186.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="203.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="220.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="237.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="254.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="271.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="54.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="71.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="88.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="105.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="122.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="139.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="156.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="173.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="190.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="207.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="224.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="241.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="258.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="275.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="292.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="309.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="326.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="343.0" y="288.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="20.0" y="305.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<rect x="37.0" y="305.0" width="15.0" height="15.0" rx="2" class="empty"><title>neither</title></rect>
+<text x="20.0" y="28.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">The 302 windows of 10 words, one square each</text>
+<rect x="390.0" y="54.0" width="14.0" height="14.0" rx="2" class="pos"/>
+<text x="412.0" y="67.0" text-anchor="start" class="ink" style="font-size:15px">both words: 16</text>
+<rect x="390.0" y="82.0" width="14.0" height="14.0" rx="2" class="dot"/>
+<text x="412.0" y="95.0" text-anchor="start" class="ink" style="font-size:15px">only hospital: 13</text>
+<rect x="390.0" y="110.0" width="14.0" height="14.0" rx="2" class="dot-faint"/>
+<text x="412.0" y="123.0" text-anchor="start" class="ink" style="font-size:15px">only patient: 8</text>
+<rect x="390.0" y="138.0" width="14.0" height="14.0" rx="2" class="empty"/>
+<text x="412.0" y="151.0" text-anchor="start" class="ink" style="font-size:15px">neither: 265</text>
+<text x="390.0" y="192.0" text-anchor="start" class="muted" style="font-size:15px">hospital: 29 windows; patient: 24.</text>
+<text x="390.0" y="216.0" text-anchor="start" class="muted" style="font-size:15px">By chance alone, both would be in</text>
+<text x="390.0" y="240.0" text-anchor="start" class="muted" style="font-size:15px">29 × 24 / 302 ≈ 2.3 windows.</text>
+<text x="390.0" y="264.0" text-anchor="start" class="ink" style="font-size:15px;font-weight:600">They are in 16: 6.9 times more.</text>
+</svg>

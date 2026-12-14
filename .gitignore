@@ -135,3 +135,6 @@ dmypy.json
 .idea/
 # Local benchmarks (not published)
 benchmarks/
+
+# Local scripts that generate the documentation figures (only the SVGs are published)
+figures_src/

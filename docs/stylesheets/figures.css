@@ -1,0 +1,94 @@
+/* Figures of the explanation pages.
+   The SVGs are inlined in the page and carry classes instead of colours, so
+   they follow the light and dark themes. Topic colours (t0..t3) are a
+   colour-blind-checked categorical palette, one step per theme. */
+
+:root {
+  --gf-t0: #2a78d6;  /* economy */
+  --gf-t1: #eb6834;  /* health */
+  --gf-t2: #1baf7a;  /* football */
+  --gf-t3: #eda100;  /* education */
+  --gf-neutral: #d9d8d2;
+  --gf-neg: #e34948;
+  --gf-pos: #2a78d6;
+  --gf-mid: #f0efec;
+  --gf-wash: rgba(42, 120, 214, 0.10);
+}
+
+[data-md-color-scheme="slate"] {
+  --gf-t0: #3987e5;
+  --gf-t1: #d95926;
+  --gf-t2: #199e70;
+  --gf-t3: #c98500;
+  --gf-neutral: #383835;
+  --gf-neg: #e66767;
+  --gf-pos: #3987e5;
+  --gf-mid: #2c2c2a;
+  --gf-wash: rgba(57, 135, 229, 0.14);
+}
+
+/* The theme gives figures width: fit-content, which for an SVG without its
+   own width means the width of the caption; take the full column instead. */
+.md-typeset figure.gf-figure {
+  display: block;
+  width: 100%;
+  margin: 1.6em 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.md-typeset figure.gf-figure figcaption {
+  max-width: 100%;
+  margin: 0.6em 0 0;
+  font-style: normal;
+  font-size: 0.68rem;
+  color: var(--md-default-fg-color--light);
+  text-align: left;
+}
+
+svg.gf {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--md-text-font-family, system-ui, -apple-system, "Segoe UI", sans-serif);
+  font-size: 15px;
+}
+
+svg.gf text { fill: var(--md-default-fg-color); }
+svg.gf text.ink { fill: var(--md-default-fg-color); }
+svg.gf text.muted { fill: var(--md-default-fg-color--light); }
+svg.gf text.faint { fill: var(--md-default-fg-color--lighter); }
+svg.gf text.on-fill { fill: #ffffff; }
+svg.gf text.on-fill-dark { fill: #0b0b0b; }
+svg.gf text.on-ink { fill: var(--md-default-bg-color); }
+svg.gf text.strike { fill: var(--md-default-fg-color--lighter); text-decoration: line-through; }
+
+svg.gf .t0 { fill: var(--gf-t0); }
+svg.gf .t1 { fill: var(--gf-t1); }
+svg.gf .t2 { fill: var(--gf-t2); }
+svg.gf .t3 { fill: var(--gf-t3); }
+svg.gf .neutral { fill: var(--gf-neutral); }
+svg.gf .pos { fill: var(--gf-pos); }
+svg.gf .neg { fill: var(--gf-neg); }
+svg.gf .wash { fill: var(--gf-wash); }
+svg.gf .dot { fill: var(--md-default-fg-color--light); }
+svg.gf .dot-strong { fill: var(--md-default-fg-color); }
+svg.gf .dot-faint { fill: var(--md-default-fg-color--lighter); }
+svg.gf .empty { fill: var(--md-default-fg-color--lightest); }
+svg.gf .card { fill: var(--md-default-bg-color); stroke: var(--md-default-fg-color--lighter); stroke-width: 1; }
+svg.gf .card-hi { fill: var(--gf-wash); stroke: var(--gf-t0); stroke-width: 2; }
+svg.gf .ring { fill: none; stroke: var(--md-default-bg-color); stroke-width: 2; }
+
+svg.gf .axis { stroke: var(--md-default-fg-color--lighter); stroke-width: 1; fill: none; }
+svg.gf .grid { stroke: var(--md-default-fg-color--lightest); stroke-width: 1; fill: none; }
+svg.gf .arrow { stroke: var(--md-default-fg-color--light); stroke-width: 1.5; fill: none; stroke-linecap: round; }
+svg.gf .bracket { stroke: var(--md-default-fg-color--light); stroke-width: 1.5; fill: none; }
+svg.gf .bracket-hi { stroke: var(--gf-t0); stroke-width: 2; fill: none; }
+svg.gf .line-t0 { stroke: var(--gf-t0); stroke-width: 2; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+svg.gf .line-t1 { stroke: var(--gf-t1); stroke-width: 2; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+svg.gf .line-ink { stroke: var(--md-default-fg-color--light); stroke-width: 2; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+
+/* diverging cells for NPMI matrices: the class carries the step, fill-opacity the strength */
+svg.gf .div-pos { fill: var(--gf-pos); }
+svg.gf .div-neg { fill: var(--gf-neg); }
+svg.gf .div-mid { fill: var(--gf-mid); }

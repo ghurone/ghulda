@@ -1,0 +1,86 @@
+<svg class="gf" viewBox="0 0 760 504" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>NPMI of real word pairs</title>
+<desc>NPMI of eleven pairs of words in the tutorial, from hospital and patient (0.66) to team and inflation (-0.84), on a scale from -1 to 1. Pairs above 0 share windows more often than chance, pairs near 0 as often as chance, pairs below 0 less often.</desc>
+<text x="20.0" y="28.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">NPMI of word pairs (windows of 10 words)</text>
+<text x="457.0" y="58.0" text-anchor="middle" class="muted" style="font-size:15px">less than chance</text>
+<text x="627.0" y="58.0" text-anchor="middle" class="muted" style="font-size:15px">more than chance</text>
+<line x1="372.0" y1="92.0" x2="372.0" y2="424.0" class="grid"/>
+<text x="372.0" y="86.0" text-anchor="middle" class="muted" style="font-size:14px">−1</text>
+<line x1="457.0" y1="92.0" x2="457.0" y2="424.0" class="grid"/>
+<text x="457.0" y="86.0" text-anchor="middle" class="muted" style="font-size:14px">−0.5</text>
+<line x1="542.0" y1="92.0" x2="542.0" y2="424.0" class="axis"/>
+<text x="542.0" y="86.0" text-anchor="middle" class="muted" style="font-size:14px">0</text>
+<line x1="627.0" y1="92.0" x2="627.0" y2="424.0" class="grid"/>
+<text x="627.0" y="86.0" text-anchor="middle" class="muted" style="font-size:14px">0.5</text>
+<line x1="712.0" y1="92.0" x2="712.0" y2="424.0" class="grid"/>
+<text x="712.0" y="86.0" text-anchor="middle" class="muted" style="font-size:14px">1</text>
+<text x="350.0" y="86.0" text-anchor="end" class="muted" style="font-size:14px">both in</text>
+<text x="20.0" y="115.0" text-anchor="start" class="ink" style="font-size:15px">hospital · patient</text>
+<text x="350.0" y="115.0" text-anchor="end" class="muted" style="font-size:14px">16 of 302</text>
+<line x1="542.0" y1="110.0" x2="654.1" y2="110.0" class="grid"/>
+<circle cx="654.1" cy="110.0" r="6" class="pos"><title>hospital, patient: NPMI 0.660</title></circle>
+<circle cx="654.1" cy="110.0" r="6" class="ring"/>
+<text x="666.1" y="115.0" text-anchor="start" class="muted" style="font-size:14px">0.66</text>
+<text x="20.0" y="145.0" text-anchor="start" class="ink" style="font-size:15px">team · league</text>
+<text x="350.0" y="145.0" text-anchor="end" class="muted" style="font-size:14px">20 of 302</text>
+<line x1="542.0" y1="140.0" x2="653.0" y2="140.0" class="grid"/>
+<circle cx="653.0" cy="140.0" r="6" class="pos"><title>team, league: NPMI 0.653</title></circle>
+<circle cx="653.0" cy="140.0" r="6" class="ring"/>
+<text x="665.0" y="145.0" text-anchor="start" class="muted" style="font-size:14px">0.65</text>
+<text x="20.0" y="175.0" text-anchor="start" class="ink" style="font-size:15px">central_bank · interest_rate</text>
+<text x="350.0" y="175.0" text-anchor="end" class="muted" style="font-size:14px">5 of 302</text>
+<line x1="542.0" y1="170.0" x2="645.0" y2="170.0" class="grid"/>
+<circle cx="645.0" cy="170.0" r="6" class="pos"><title>central_bank, interest_rate: NPMI 0.606</title></circle>
+<circle cx="645.0" cy="170.0" r="6" class="ring"/>
+<text x="657.0" y="175.0" text-anchor="start" class="muted" style="font-size:14px">0.61</text>
+<text x="20.0" y="205.0" text-anchor="start" class="ink" style="font-size:15px">inflation · interest_rate</text>
+<text x="350.0" y="205.0" text-anchor="end" class="muted" style="font-size:14px">9 of 302</text>
+<line x1="542.0" y1="200.0" x2="619.7" y2="200.0" class="grid"/>
+<circle cx="619.7" cy="200.0" r="6" class="pos"><title>inflation, interest_rate: NPMI 0.457</title></circle>
+<circle cx="619.7" cy="200.0" r="6" class="ring"/>
+<text x="631.7" y="205.0" text-anchor="start" class="muted" style="font-size:14px">0.46</text>
+<text x="20.0" y="235.0" text-anchor="start" class="ink" style="font-size:15px">student · teacher</text>
+<text x="350.0" y="235.0" text-anchor="end" class="muted" style="font-size:14px">14 of 302</text>
+<line x1="542.0" y1="230.0" x2="612.5" y2="230.0" class="grid"/>
+<circle cx="612.5" cy="230.0" r="6" class="pos"><title>student, teacher: NPMI 0.414</title></circle>
+<circle cx="612.5" cy="230.0" r="6" class="ring"/>
+<text x="624.5" y="235.0" text-anchor="start" class="muted" style="font-size:14px">0.41</text>
+<text x="20.0" y="265.0" text-anchor="start" class="ink" style="font-size:15px">open · hospital</text>
+<text x="350.0" y="265.0" text-anchor="end" class="muted" style="font-size:14px">7 of 302</text>
+<line x1="542.0" y1="260.0" x2="585.2" y2="260.0" class="grid"/>
+<circle cx="585.2" cy="260.0" r="6" class="pos"><title>open, hospital: NPMI 0.254</title></circle>
+<circle cx="585.2" cy="260.0" r="6" class="ring"/>
+<text x="597.2" y="265.0" text-anchor="start" class="muted" style="font-size:14px">0.25</text>
+<text x="20.0" y="295.0" text-anchor="start" class="ink" style="font-size:15px">government · school</text>
+<text x="350.0" y="295.0" text-anchor="end" class="muted" style="font-size:14px">2 of 302</text>
+<line x1="542.0" y1="290.0" x2="550.1" y2="290.0" class="grid"/>
+<circle cx="550.1" cy="290.0" r="6" class="dot-strong"><title>government, school: NPMI 0.047</title></circle>
+<circle cx="550.1" cy="290.0" r="6" class="ring"/>
+<text x="562.1" y="295.0" text-anchor="start" class="muted" style="font-size:14px">0.05</text>
+<text x="20.0" y="325.0" text-anchor="start" class="ink" style="font-size:15px">open · school</text>
+<text x="350.0" y="325.0" text-anchor="end" class="muted" style="font-size:14px">3 of 302</text>
+<line x1="542.0" y1="320.0" x2="540.2" y2="320.0" class="grid"/>
+<circle cx="540.2" cy="320.0" r="6" class="dot-strong"><title>open, school: NPMI -0.011</title></circle>
+<circle cx="540.2" cy="320.0" r="6" class="ring"/>
+<text x="552.2" y="325.0" text-anchor="start" class="muted" style="font-size:14px">−0.01</text>
+<text x="20.0" y="355.0" text-anchor="start" class="ink" style="font-size:15px">open · team</text>
+<text x="350.0" y="355.0" text-anchor="end" class="muted" style="font-size:14px">1 of 302</text>
+<line x1="542.0" y1="350.0" x2="504.5" y2="350.0" class="grid"/>
+<circle cx="504.5" cy="350.0" r="6" class="neg"><title>open, team: NPMI -0.221</title></circle>
+<circle cx="504.5" cy="350.0" r="6" class="ring"/>
+<text x="516.5" y="355.0" text-anchor="start" class="muted" style="font-size:14px">−0.22</text>
+<text x="20.0" y="385.0" text-anchor="start" class="ink" style="font-size:15px">goal · vaccine</text>
+<text x="350.0" y="385.0" text-anchor="end" class="muted" style="font-size:14px">0 of 302</text>
+<line x1="542.0" y1="380.0" x2="414.1" y2="380.0" class="grid"/>
+<circle cx="414.1" cy="380.0" r="6" class="neg"><title>goal, vaccine: NPMI -0.753</title></circle>
+<circle cx="414.1" cy="380.0" r="6" class="ring"/>
+<text x="426.1" y="385.0" text-anchor="start" class="muted" style="font-size:14px">−0.75</text>
+<text x="20.0" y="415.0" text-anchor="start" class="ink" style="font-size:15px">team · inflation</text>
+<text x="350.0" y="415.0" text-anchor="end" class="muted" style="font-size:14px">0 of 302</text>
+<line x1="542.0" y1="410.0" x2="399.8" y2="410.0" class="grid"/>
+<circle cx="399.8" cy="410.0" r="6" class="neg"><title>team, inflation: NPMI -0.836</title></circle>
+<circle cx="399.8" cy="410.0" r="6" class="ring"/>
+<text x="411.8" y="415.0" text-anchor="start" class="muted" style="font-size:14px">−0.84</text>
+<text x="20.0" y="456.0" text-anchor="start" class="muted" style="font-size:15px">Pairs that never share a window score about −0.8 here, not −1:</text>
+<text x="20.0" y="480.0" text-anchor="start" class="muted" style="font-size:15px">a tiny constant (10⁻¹²) is added to avoid log(0).</text>
+</svg>

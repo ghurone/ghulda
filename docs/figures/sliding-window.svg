@@ -1,0 +1,67 @@
+<svg class="gf" viewBox="0 0 760 588" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Sliding windows of 10 words</title>
+<desc>The 16 words of text 110 after tokenisation, top to bottom, with the 7 windows of 10 words that slide over it one word at a time. school appears in 2 windows, teacher in 5, and both in 2. A window of 70 or 110 words holds the whole text.</desc>
+<text x="20.0" y="26.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">text 110</text>
+<text x="20.0" y="50.0" text-anchor="start" class="muted" style="font-size:15px">16 words</text>
+<text x="184.0" y="26.0" text-anchor="start" class="ink" style="font-size:17px;font-weight:600">windows of 10 words</text>
+<text x="22.0" y="94.0" text-anchor="start" class="ink" style="font-size:15px">city</text>
+<rect x="14.0" y="104.0" width="150.0" height="22.0" rx="4" class="card-hi"/>
+<text x="22.0" y="120.0" text-anchor="start" class="ink" style="font-size:15px">school</text>
+<text x="22.0" y="146.0" text-anchor="start" class="ink" style="font-size:15px">system</text>
+<text x="22.0" y="172.0" text-anchor="start" class="ink" style="font-size:15px">hire</text>
+<rect x="14.0" y="182.0" width="150.0" height="22.0" rx="4" class="card-hi"/>
+<text x="22.0" y="198.0" text-anchor="start" class="ink" style="font-size:15px">teacher</text>
+<text x="22.0" y="224.0" text-anchor="start" class="ink" style="font-size:15px">early</text>
+<text x="22.0" y="250.0" text-anchor="start" class="ink" style="font-size:15px">childhood</text>
+<text x="22.0" y="276.0" text-anchor="start" class="ink" style="font-size:15px">education</text>
+<text x="22.0" y="302.0" text-anchor="start" class="ink" style="font-size:15px">open</text>
+<text x="22.0" y="328.0" text-anchor="start" class="ink" style="font-size:15px">nursery</text>
+<text x="22.0" y="354.0" text-anchor="start" class="ink" style="font-size:15px">place</text>
+<text x="22.0" y="380.0" text-anchor="start" class="ink" style="font-size:15px">city</text>
+<text x="22.0" y="406.0" text-anchor="start" class="ink" style="font-size:15px">want</text>
+<text x="22.0" y="432.0" text-anchor="start" class="ink" style="font-size:15px">clear</text>
+<text x="22.0" y="458.0" text-anchor="start" class="ink" style="font-size:15px">waiting_list</text>
+<text x="22.0" y="484.0" text-anchor="start" class="ink" style="font-size:15px">end</text>
+<path d="M208.0,80.0 H200.0 V332.0 H208.0" class="bracket-hi"/>
+<text x="204.0" y="50.0" text-anchor="middle" class="muted" style="font-size:14px">1</text>
+<text x="204.0" y="518.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<text x="204.0" y="542.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<path d="M246.0,106.0 H238.0 V358.0 H246.0" class="bracket-hi"/>
+<text x="242.0" y="50.0" text-anchor="middle" class="muted" style="font-size:14px">2</text>
+<text x="242.0" y="518.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<text x="242.0" y="542.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<path d="M284.0,132.0 H276.0 V384.0 H284.0" class="bracket"/>
+<text x="280.0" y="50.0" text-anchor="middle" class="muted" style="font-size:14px">3</text>
+<text x="280.0" y="518.0" text-anchor="middle" class="faint" style="font-size:15px">–</text>
+<text x="280.0" y="542.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<path d="M322.0,158.0 H314.0 V410.0 H322.0" class="bracket"/>
+<text x="318.0" y="50.0" text-anchor="middle" class="muted" style="font-size:14px">4</text>
+<text x="318.0" y="518.0" text-anchor="middle" class="faint" style="font-size:15px">–</text>
+<text x="318.0" y="542.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<path d="M360.0,184.0 H352.0 V436.0 H360.0" class="bracket"/>
+<text x="356.0" y="50.0" text-anchor="middle" class="muted" style="font-size:14px">5</text>
+<text x="356.0" y="518.0" text-anchor="middle" class="faint" style="font-size:15px">–</text>
+<text x="356.0" y="542.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<path d="M398.0,210.0 H390.0 V462.0 H398.0" class="bracket"/>
+<text x="394.0" y="50.0" text-anchor="middle" class="muted" style="font-size:14px">6</text>
+<text x="394.0" y="518.0" text-anchor="middle" class="faint" style="font-size:15px">–</text>
+<text x="394.0" y="542.0" text-anchor="middle" class="faint" style="font-size:15px">–</text>
+<path d="M436.0,236.0 H428.0 V488.0 H436.0" class="bracket"/>
+<text x="432.0" y="50.0" text-anchor="middle" class="muted" style="font-size:14px">7</text>
+<text x="432.0" y="518.0" text-anchor="middle" class="faint" style="font-size:15px">–</text>
+<text x="432.0" y="542.0" text-anchor="middle" class="faint" style="font-size:15px">–</text>
+<path d="M498.0,80.0 H490.0 V488.0 H498.0" class="bracket"/>
+<text x="494.0" y="50.0" text-anchor="middle" class="muted" style="font-size:14px">70, 110</text>
+<text x="494.0" y="518.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<text x="494.0" y="542.0" text-anchor="middle" class="ink" style="font-size:15px">✓</text>
+<text x="20.0" y="518.0" text-anchor="start" class="muted" style="font-size:15px">has school?</text>
+<text x="20.0" y="542.0" text-anchor="start" class="muted" style="font-size:15px">has teacher?</text>
+<text x="534.0" y="94.0" text-anchor="start" class="ink" style="font-size:15px">7 windows of 10:</text>
+<text x="534.0" y="118.0" text-anchor="start" class="ink" style="font-size:15px">school in 2,</text>
+<text x="534.0" y="142.0" text-anchor="start" class="ink" style="font-size:15px">teacher in 5,</text>
+<text x="534.0" y="166.0" text-anchor="start" class="ink" style="font-size:15px">both in 2.</text>
+<text x="534.0" y="190.0" text-anchor="start" class="muted" style="font-size:15px"></text>
+<text x="534.0" y="214.0" text-anchor="start" class="muted" style="font-size:15px">One window of 70</text>
+<text x="534.0" y="238.0" text-anchor="start" class="muted" style="font-size:15px">or 110 words holds</text>
+<text x="534.0" y="262.0" text-anchor="start" class="muted" style="font-size:15px">the whole text.</text>
+</svg>
