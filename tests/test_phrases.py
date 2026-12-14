@@ -116,3 +116,22 @@ def test_connector_words_do_not_count_towards_max_words():
     assert two.transform_doc(["bank", "of", "england"], mode="merge") == ["bank_of_england"]
     three = Phrases(min_count=3, threshold=0.1, scoring="npmi", connector_words={"of"}, max_words=3).fit(docs)
     assert three.transform_doc(docs[0], mode="merge") == ["bank_of_england_governor"]
+
+
+def test_new_counts_and_settings_reach_transform():
+    # transform keeps the accepted phrases of each pass; they must follow the counts and the threshold
+    phrases = Phrases(min_count=3, threshold=0.5, scoring="npmi")
+    phrases.partial_fit([["red", "car"], ["red"], ["car"]] * 3)
+    assert phrases.transform_doc(["red", "car"], mode="merge") == ["red", "car"]
+    phrases.partial_fit([["red", "car"]] * 20)
+    assert phrases.transform_doc(["red", "car"], mode="merge") == ["red_car"]
+    phrases.thresholds = [0.99]
+    assert phrases.transform_doc(["red", "car"], mode="merge") == ["red", "car"]
+
+
+def test_documents_can_be_generators():
+    docs = [["central", "bank", "raise"]] * 10
+    from_lists = Phrases(min_count=3, threshold=0.1).fit(docs)
+    from_iters = Phrases(min_count=3, threshold=0.1).fit(iter(d) for d in docs)
+    assert from_iters.export_phrases() == from_lists.export_phrases()
+    assert from_iters.transform_doc(iter(docs[0])) == ["central", "bank", "raise", "central_bank"]

@@ -20,8 +20,8 @@ For each chunk of documents, `_train` runs:
 4. Sufficient statistics (`_kernels.word_groups` and
    `_kernels.accumulate_sstats`), only for the words present in the chunk.
 5. Topic update (`LDA._m_step`): the statistics are scaled to the size of the
-   corpus and blended into lambda with weight rho, then `E[log beta]` is
-   recomputed.
+   corpus and blended into lambda with weight rho (`_kernels.blend_sstats`,
+   in parallel over words), then `E[log beta]` is recomputed.
 6. eta update, if learned: one damped Newton step, using `E[log beta]`
    averaged over topics. The new eta enters lambda from the next update on.
 
@@ -56,6 +56,22 @@ Coherence counting splits the documents into blocks, counts integers in each
 block and adds the blocks afterwards. Integer sums are exact, so the result
 does not depend on the number of blocks.
 
+## Single precision
+
+With `dtype=np.float32` the topic arrays are stored in single precision,
+which halves their memory. The arithmetic of inference still runs in
+float64, for speed: in float32, `exp(E[log beta])` and `exp(E[log theta])`
+are often smaller than about 1.2e-38, the smallest normal float32, and
+become subnormal numbers. A multiplication with a subnormal operand can take
+over 200 clock cycles instead of 4 (Andrysco et al., 2015). Before ghulda
+kept the work arrays in float64, float32 training was about 5 times slower
+than float64 on a vocabulary of 30,000 words with 100 topics.
+
+For the same reason, values of `exp(E[log beta])` below the smallest normal
+float32 are stored as zero. They are too small to change the result: each
+one is added to a sum that also holds `eps`, about 1.2e-7 in float32. In
+float64 nothing is flushed, so float64 results are unchanged.
+
 ## Digamma
 
 numba cannot call `scipy.special.digamma` inside compiled code, so
@@ -88,6 +104,9 @@ These tests are skipped unless gensim is installed
 
 ## References
 
+- Andrysco, M., Kohlbrenner, D., Mowery, K., Jhala, R., Lerner, S. and
+  Shacham, H. (2015). On Subnormal Floating Point and Abnormal Timing. In
+  *2015 IEEE Symposium on Security and Privacy*, 623-639.
 - Blei, D. M., Ng, A. Y. and Jordan, M. I. (2003). Latent Dirichlet
   Allocation. *Journal of Machine Learning Research*, 3, 993-1022.
 - Hoffman, M. D., Blei, D. M. and Bach, F. (2010). Online Learning for Latent

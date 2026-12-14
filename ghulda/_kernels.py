@@ -75,11 +75,16 @@ def _dirichlet_expectation_1d(gamma, out_exp):
 
 
 @njit(parallel=True, cache=True, nogil=True)
-def dirichlet_expectation_rows(sstats_t, eta, col_sums, elog_inout, exp_out, row_diff):
+def dirichlet_expectation_rows(sstats_t, eta, col_sums, elog_inout, exp_out, row_diff, tiny):
     """Compute ``E[log beta]`` and its exponential for every topic, in parallel over words.
 
     Each topic ``k`` is a Dirichlet with parameters
     ``lambda[:, k] = sstats_t[:, k] + eta``.
+
+    Exponentials below ``tiny`` are stored as zero. In float32 many of them
+    would otherwise be subnormal numbers, which the processor handles many
+    times more slowly than normal ones; they are also too small to change
+    any result.
 
     Parameters
     ----------
@@ -96,6 +101,9 @@ def dirichlet_expectation_rows(sstats_t, eta, col_sums, elog_inout, exp_out, row
         Output: ``exp(E[log beta])``.
     row_diff : ndarray of shape (V,)
         Output: for each word, ``sum_k |new - previous|``.
+    tiny : float
+        Smallest normal number of the storage type: ``numpy.finfo(dtype).tiny``
+        for float32, ``0.0`` for float64 (no flushing).
     """
     n_words, n_topics = sstats_t.shape
     psi_sums = np.empty(n_topics, dtype=np.float64)
@@ -107,8 +115,40 @@ def dirichlet_expectation_rows(sstats_t, eta, col_sums, elog_inout, exp_out, row
             e = digamma(sstats_t[w, k] + eta[w]) - psi_sums[k]
             diff += abs(e - elog_inout[w, k])
             elog_inout[w, k] = e
-            exp_out[w, k] = math.exp(e)
+            v = math.exp(e)
+            exp_out[w, k] = v if v >= tiny else 0.0
         row_diff[w] = diff
+
+
+@njit(parallel=True, cache=True, nogil=True)
+def blend_sstats(sstats_t, words, local, keep, step):
+    """Blend the statistics of a chunk into the topics, in parallel over words.
+
+    Computes ``sstats_t *= keep`` and then
+    ``sstats_t[words] += step * local``, with the same operations, and so
+    the same rounding, as those two numpy statements.
+
+    Parameters
+    ----------
+    sstats_t : ndarray of shape (V, K)
+        Sufficient statistics of the topics, updated in place.
+    words : ndarray of shape (U,)
+        Distinct word ids of the chunk, in increasing order.
+    local : ndarray of shape (U, K)
+        Statistics of the chunk for those words.
+    keep : float
+        ``1 - rho``, in the type of ``sstats_t``.
+    step : float
+        ``rho`` times the scale of the chunk, in the type of ``sstats_t``.
+    """
+    n_words, n_topics = sstats_t.shape
+    for w in prange(n_words):
+        for k in range(n_topics):
+            sstats_t[w, k] *= keep
+    for u in prange(words.shape[0]):
+        w = words[u]
+        for k in range(n_topics):
+            sstats_t[w, k] += step * local[u, k]
 
 
 # ---------------------------------------------------------------------------
@@ -194,6 +234,10 @@ def e_step(indptr, indices, data, gamma, exp_elogbeta_t, alpha, max_iter, thresh
            exp_elogtheta_out, ctsphi_out):
     """Run inference for every document of a chunk, in parallel, keeping what the M-step needs.
 
+    The work arrays are float64 whatever the type of the inputs. In float32,
+    ``exp(E[log theta])`` and the products in ``phinorm`` would often be
+    subnormal numbers, which make the arithmetic many times slower.
+
     Parameters
     ----------
     indptr, indices, data : ndarray
@@ -212,20 +256,23 @@ def e_step(indptr, indices, data, gamma, exp_elogbeta_t, alpha, max_iter, thresh
         Convergence threshold on the mean absolute change of gamma.
     eps : float
         Added to ``phinorm`` to avoid division by zero.
-    exp_elogtheta_out : ndarray of shape (D, K)
+    exp_elogtheta_out : ndarray of shape (D, K), float64
         Output: ``exp(E[log theta])`` of each document.
-    ctsphi_out : ndarray of shape (nnz,)
+    ctsphi_out : ndarray of shape (nnz,), float64
         Output: ``count / phinorm`` for each non-zero entry.
     """
     n_docs, n_topics = gamma.shape
     for d in prange(n_docs):
         start = indptr[d]
         end = indptr[d + 1]
-        phinorm = np.empty(end - start, dtype=gamma.dtype)
-        last = np.empty(n_topics, dtype=gamma.dtype)
-        acc = np.empty(n_topics, dtype=gamma.dtype)
-        _infer_doc(indices[start:end], data[start:end], gamma[d], exp_elogbeta_t, alpha,
+        gammad = gamma[d].astype(np.float64)
+        phinorm = np.empty(end - start, dtype=np.float64)
+        last = np.empty(n_topics, dtype=np.float64)
+        acc = np.empty(n_topics, dtype=np.float64)
+        _infer_doc(indices[start:end], data[start:end], gammad, exp_elogbeta_t, alpha,
                    max_iter, threshold, eps, exp_elogtheta_out[d], phinorm, last, acc)
+        for k in range(n_topics):
+            gamma[d, k] = gammad[k]
         for j in range(end - start):
             ctsphi_out[start + j] = data[start + j] / phinorm[j]
 
@@ -236,17 +283,21 @@ def infer(indptr, indices, data, gamma, exp_elogbeta_t, alpha, max_iter, thresho
 
     Used by ``transform`` and by the exact bound. Takes the same parameters
     as ``e_step`` without its two outputs; ``gamma`` is updated in place.
+    The work arrays are float64, as in ``e_step``.
     """
     n_docs, n_topics = gamma.shape
     for d in prange(n_docs):
         start = indptr[d]
         end = indptr[d + 1]
-        phinorm = np.empty(end - start, dtype=gamma.dtype)
-        last = np.empty(n_topics, dtype=gamma.dtype)
-        acc = np.empty(n_topics, dtype=gamma.dtype)
-        exp_elogthetad = np.empty(n_topics, dtype=gamma.dtype)
-        _infer_doc(indices[start:end], data[start:end], gamma[d], exp_elogbeta_t, alpha,
+        gammad = gamma[d].astype(np.float64)
+        phinorm = np.empty(end - start, dtype=np.float64)
+        last = np.empty(n_topics, dtype=np.float64)
+        acc = np.empty(n_topics, dtype=np.float64)
+        exp_elogthetad = np.empty(n_topics, dtype=np.float64)
+        _infer_doc(indices[start:end], data[start:end], gammad, exp_elogbeta_t, alpha,
                    max_iter, threshold, eps, exp_elogthetad, phinorm, last, acc)
+        for k in range(n_topics):
+            gamma[d, k] = gammad[k]
 
 
 # ---------------------------------------------------------------------------

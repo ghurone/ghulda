@@ -5,6 +5,7 @@ from __future__ import annotations
 import math
 from collections import Counter
 from collections.abc import Iterable, Sequence
+from itertools import pairwise
 from numbers import Integral, Real
 
 from tqdm.auto import tqdm
@@ -43,6 +44,11 @@ def _npmi_score(count_a, count_b, count_ab, len_vocab, min_count, corpus_word_co
 
 
 _SCORERS = {"default": _default_score, "npmi": _npmi_score}
+
+
+def _as_list(doc: Sequence[str]) -> list[str] | tuple[str, ...]:
+    """Return ``doc`` as a list or tuple, so it can be sliced and read twice."""
+    return doc if isinstance(doc, (list, tuple)) else list(doc)
 
 
 class _Layer:
@@ -201,6 +207,7 @@ class Phrases:
         self.mode = mode
         self.verbose = verbose
         self.layers: list[_Layer] = []
+        self._tables: dict = {}
 
     @staticmethod
     def _check_thresholds(threshold, scoring: str, n_passes: int) -> list[float]:
@@ -259,21 +266,22 @@ class Phrases:
         if n_passes > 1:
             documents = list(documents)
         self.layers = []
+        self._tables = {}
         current = None
         for level in range(n_passes):
             layer = _Layer()
-            source = ([(w, 1) for w in doc] for doc in documents) if level == 0 else current
+            source = ((_as_list(doc), None) for doc in documents) if level == 0 else current
             desc = "Phrases" if n_passes == 1 else f"Phrases (pass {level + 1}/{n_passes})"
             it = tqdm(source, desc=desc, total=len(documents) if n_passes > 1 else None) \
                 if self.verbose else source
             kept = [] if level < n_passes - 1 else None
-            for items in it:
-                self._count(layer, items)
+            for tokens, sizes in it:
+                self._count(layer, tokens, sizes)
                 if kept is not None:
-                    kept.append(items)
+                    kept.append((tokens, sizes))
             self.layers.append(layer)
             if level < n_passes - 1:
-                current = [[(tok, n) for tok, n, _ in self._analyze(level, items)] for items in kept]
+                current = [self._analyze(level, tokens, sizes)[:2] for tokens, sizes in kept]
         return self
 
     def partial_fit(self, documents: Iterable[Sequence[str]]) -> Phrases:
@@ -304,33 +312,52 @@ class Phrases:
                              "use fit on all the documents")
         if not self.layers:
             self.layers = [_Layer()]
+        self._tables = {}
         layer = self.layers[0]
         it = tqdm(documents, desc="Phrases") if self.verbose else documents
         for doc in it:
-            self._count(layer, [(w, 1) for w in doc])
+            self._count(layer, _as_list(doc))
         return self
 
-    def _count(self, layer: _Layer, items: Sequence[tuple[str, int]]) -> None:
+    def _count(self, layer: _Layer, tokens: Sequence[str], sizes: Sequence[int] | None = None) -> None:
         """Add the tokens and candidate phrases of one document to ``layer``.
 
-        ``items`` are ``(token, n_words)`` pairs, where ``n_words`` counts the
-        words of a phrase without its connector words; candidates longer than
-        ``max_words`` words are not counted.
+        Parameters
+        ----------
+        layer : _Layer
+            Counts to add to.
+        tokens : list of str
+            Tokens of the document.
+        sizes : list of int, optional
+            Number of words in each token, connector words not counted;
+            ``None`` means one word each, as in the first pass. Candidates
+            longer than ``max_words`` words are not counted.
         """
-        connectors = self.connector_words
+        layer.corpus_word_count += len(tokens)
         words, phrases = layer.word_counts, layer.phrase_counts
+        connectors = self.connector_words
+        max_words = self.max_words
+        if not connectors:
+            # Counter.update loops in C, several times faster than a Python loop.
+            words.update(tokens)
+            if sizes is None:
+                phrases.update(pairwise(tokens))     # two single words always fit
+            else:
+                phrases.update((a, b) for a, b, na, nb in zip(tokens, tokens[1:], sizes, sizes[1:])
+                               if na + nb <= max_words)
+            return
         start = None
-        between: list[tuple[str, int]] = []
-        for tok, n in items:
+        start_size = 0
+        between: list[str] = []
+        for i, tok in enumerate(tokens):
+            n = 1 if sizes is None else sizes[i]
             if tok not in connectors:
                 words[tok] += 1
-                if start is not None:
-                    if start[1] + n <= self.max_words:      # connector words do not count
-                        phrases[(start[0], *(b[0] for b in between), tok)] += 1
-                start, between = (tok, n), []
+                if start is not None and start_size + n <= max_words:    # connector words do not count
+                    phrases[(start, *between, tok)] += 1
+                start, start_size, between = tok, n, []
             elif start is not None:
-                between.append((tok, n))
-            layer.corpus_word_count += 1
+                between.append(tok)
 
     # -- Scoring --------------------------------------------------------------
 
@@ -373,50 +400,118 @@ class Phrases:
             self.min_count, counts.corpus_word_count,
         )
 
-    def _analyze(self, level: int, items: Sequence[tuple[str, int]]) -> list[tuple[str, int, bool]]:
+    def _accepted(self, level: int) -> dict[tuple[str, ...], str]:
+        """Return the phrases of one pass that score above its threshold.
+
+        Scores depend only on the counts, so they are computed once per pass
+        and kept until the counts or the scoring settings change.
+
+        Returns
+        -------
+        accepted : dict of tuple of str to str
+            Tokens of each phrase mapped to the phrase joined with
+            ``delimiter``.
+        """
+        key = (self.thresholds[level], self.scoring, self.min_count, self.delimiter)
+        cached = self._tables.get(level)
+        if cached is not None and cached[0] == key:
+            return cached[1]
+        counts = self.layers[level]
+        word_counts = counts.word_counts
+        scorer = _SCORERS[self.scoring]
+        len_vocab = len(word_counts) + len(counts.phrase_counts)
+        threshold = self.thresholds[level]
+        accepted = {}
+        for tokens, count_ab in counts.phrase_counts.items():
+            count_a = word_counts.get(tokens[0], 0)
+            count_b = word_counts.get(tokens[-1], 0)
+            if count_a <= 0 or count_b <= 0 or count_ab <= 0:
+                continue
+            if scorer(count_a, count_b, count_ab, len_vocab, self.min_count,
+                      counts.corpus_word_count) > threshold:
+                accepted[tokens] = self.delimiter.join(tokens)
+        self._tables[level] = (key, accepted)
+        return accepted
+
+    def _analyze(self, level: int, tokens: Sequence[str], sizes: Sequence[int] | None = None
+                 ) -> tuple[list[str], list[int], list[str]]:
         """Join the phrases of one pass in a document, greedily from left to right.
 
         Parameters
         ----------
         level : int
             The pass.
-        items : list of (str, int)
-            Tokens and how many original words each one holds, connector
-            words not counted.
+        tokens : list of str
+            Tokens of the document.
+        sizes : list of int, optional
+            Number of words in each token, connector words not counted;
+            ``None`` means one word each.
 
         Returns
         -------
-        tokens : list of (str, int, bool)
-            Token, number of original words and whether it is a phrase
-            formed in this pass.
+        tokens : list of str
+            Tokens after joining.
+        sizes : list of int
+            Number of words in each of them.
+        found : list of str
+            The phrases formed in this pass, in order.
         """
+        accepted = self._accepted(level)
         connectors = self.connector_words
-        threshold = self.thresholds[level]
-        out = []
+        max_words = self.max_words
+        out: list[str] = []
+        out_sizes: list[int] = []
+        found: list[str] = []
+        if not connectors:
+            i, n_tokens = 0, len(tokens)
+            while i < n_tokens:
+                if i + 1 < n_tokens:
+                    size = 2 if sizes is None else sizes[i] + sizes[i + 1]
+                    joined = accepted.get((tokens[i], tokens[i + 1])) if size <= max_words else None
+                    if joined is not None:
+                        out.append(joined)
+                        out_sizes.append(size)
+                        found.append(joined)
+                        i += 2
+                        continue
+                out.append(tokens[i])
+                out_sizes.append(1 if sizes is None else sizes[i])
+                i += 1
+            return out, out_sizes, found
+
         start = None
-        between: list[tuple[str, int]] = []
-        for tok, n in items:
+        start_size = 0
+        between: list[str] = []
+        between_sizes: list[int] = []
+        for i, tok in enumerate(tokens):
+            n = 1 if sizes is None else sizes[i]
             if tok not in connectors:
                 if start is not None:
-                    size = start[1] + n                     # connector words do not count
-                    s = self.score(start[0], *(b[0] for b in between), tok, layer=level) \
-                        if size <= self.max_words else None
-                    if s is not None and s > threshold:
-                        out.append((self.delimiter.join([start[0], *(b[0] for b in between), tok]),
-                                    size, True))
-                        start, between = None, []
+                    size = start_size + n                   # connector words do not count
+                    joined = accepted.get((start, *between, tok)) if size <= max_words else None
+                    if joined is not None:
+                        out.append(joined)
+                        out_sizes.append(size)
+                        found.append(joined)
+                        start, between, between_sizes = None, [], []
                         continue
-                    out.append((start[0], start[1], False))
-                    out.extend((b[0], b[1], False) for b in between)
-                start, between = (tok, n), []
+                    out.append(start)
+                    out_sizes.append(start_size)
+                    out.extend(between)
+                    out_sizes.extend(between_sizes)
+                start, start_size, between, between_sizes = tok, n, [], []
             elif start is not None:
-                between.append((tok, n))
+                between.append(tok)
+                between_sizes.append(n)
             else:
-                out.append((tok, n, False))
+                out.append(tok)
+                out_sizes.append(n)
         if start is not None:
-            out.append((start[0], start[1], False))
-            out.extend((b[0], b[1], False) for b in between)
-        return out
+            out.append(start)
+            out_sizes.append(start_size)
+            out.extend(between)
+            out_sizes.extend(between_sizes)
+        return out, out_sizes, found
 
     def export_phrases(self) -> dict[str, float]:
         """Return every phrase above the threshold of its pass, with its score.
@@ -465,15 +560,16 @@ class Phrases:
         mode = mode or self.mode
         if mode not in ("append", "merge"):
             raise ValueError(f"mode must be 'append' or 'merge', got {mode!r}")
-        items = [(w, 1) for w in doc]
+        original = list(doc)
+        tokens: Sequence[str] = original
+        sizes = None
         found: list[str] = []
         for level in range(len(self.layers)):
-            analyzed = self._analyze(level, items)
-            found.extend(tok for tok, _, is_phrase in analyzed if is_phrase)
-            items = [(tok, n) for tok, n, _ in analyzed]
+            tokens, sizes, new = self._analyze(level, tokens, sizes)
+            found.extend(new)
         if mode == "merge":
-            return [tok for tok, _ in items]
-        return list(doc) + found
+            return list(tokens)
+        return original + found
 
     def transform(self, documents: Iterable[Sequence[str]], mode: str | None = None) -> list[list[str]]:
         """Apply the phrases to every document.

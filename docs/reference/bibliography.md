@@ -102,6 +102,13 @@ Incoherence of Coherence. In *Advances in Neural Information Processing
 Systems 34*.
 [proceedings](https://proceedings.neurips.cc/paper/2021/hash/0f83556a305d789b1d71815e8ea4f4b0-Abstract.html)
 
+## Numerical computing
+
+Andrysco, M., Kohlbrenner, D., Mowery, K., Jhala, R., Lerner, S. and
+Shacham, H. (2015). On Subnormal Floating Point and Abnormal Timing. In
+*2015 IEEE Symposium on Security and Privacy*, 623-639.
+[doi:10.1109/SP.2015.44](https://doi.org/10.1109/SP.2015.44)
+
 ## Software and discussions
 
 Palmetto, the reference implementation of the coherence measures of Röder
@@ -253,5 +260,14 @@ et al. (2015), and the discussions on `c_v` in its issue tracker:
   title     = {Is Automated Topic Model Evaluation Broken? The Incoherence of Coherence},
   booktitle = {Advances in Neural Information Processing Systems 34},
   year      = {2021}
+}
+
+@inproceedings{andrysco2015subnormal,
+  author    = {Andrysco, Marc and Kohlbrenner, David and Mowery, Keaton and Jhala, Ranjit and Lerner, Sorin and Shacham, Hovav},
+  title     = {On Subnormal Floating Point and Abnormal Timing},
+  booktitle = {2015 IEEE Symposium on Security and Privacy},
+  pages     = {623--639},
+  year      = {2015},
+  doi       = {10.1109/SP.2015.44}
 }
 ```

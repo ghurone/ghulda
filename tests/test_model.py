@@ -136,6 +136,32 @@ def test_top_words_and_document_topics(lda_data):
     assert doc_topics and all(p >= 0.01 for _, p in doc_topics)
 
 
+def test_float32_matches_float64_without_subnormals(lda_data):
+    _, _, _, corpus = lda_data
+    single = LDA(8, alpha="auto", dtype=np.float32, **FAST).fit(corpus)
+    double = LDA(8, alpha="auto", **FAST).fit(corpus)
+    exp_beta = single._expelogbeta_t
+    # subnormal float32 values slow the arithmetic down many times; they are stored as zero
+    assert not np.any((exp_beta > 0) & (exp_beta < np.finfo(np.float32).tiny))
+    # float32 rounding accumulates over the passes; 3.0.0 differed by 0.035 here too
+    np.testing.assert_allclose(single.get_topics(), double.get_topics(), atol=2e-3)
+    np.testing.assert_allclose(single.transform(corpus), double.transform(corpus), atol=0.05)
+
+
+@pytest.mark.parametrize("dtype", [np.float64, np.float32])
+def test_blend_kernel_matches_numpy(dtype):
+    from ghulda import _kernels as K
+    rng = np.random.RandomState(0)
+    sstats = rng.gamma(1.0, 1.0, (50, 6)).astype(dtype)
+    words = np.array([1, 4, 5, 30, 49])
+    local = rng.rand(5, 6).astype(dtype)
+    expected = sstats.copy()
+    expected *= dtype(0.7)
+    expected[words] += dtype(12.5) * local
+    K.blend_sstats(sstats, words, local, dtype(0.7), dtype(12.5))
+    assert np.array_equal(sstats, expected)
+
+
 def test_float32_and_hoffman_schedule(lda_data):
     _, _, _, corpus = lda_data
     a = LDA(8, dtype=np.float32, **FAST).fit(corpus)
