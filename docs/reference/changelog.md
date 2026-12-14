@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 (unreleased)
+## 3.0.0 (unreleased)
 
 A rewrite of the library with no dependency on gensim. The reasons for the
 main changes are in [Design decisions](../explanation/design-decisions.md).
@@ -40,7 +40,22 @@ main changes are in [Design decisions](../explanation/design-decisions.md).
   `calc_coherence`, replaced by the classes and functions above.
 - The dependency on gensim.
 
-## 1.1.1 (2025-04-03)
+## 2.0.2 (2026-06-23)
+
+- README rewritten in Portuguese. No changes to the code.
+
+## 2.0.1 (2026-06-23)
+
+- Requires gensim 4.4.0 and spaCy 3.8.14.
+- `add_bigram` finds the phrases by the `delimiter` it was given, instead
+  of always looking for `_`, and freezes the phrase model before using it.
+- `create_dictionary` no longer removes frequent words (`n_acima=1.0`)
+  when only `n_abaixo` is given; before, it removed words in more than half
+  of the documents.
+- `ModelLDA` trains in `float32` by default.
+- `Tokenizer` stores the classes it keeps as a frozenset.
+
+## 1.1.1 (2025-04-04)
 
 - `Tokenizer` accepts `disables`, the spaCy components to disable.
 

@@ -222,7 +222,7 @@ class LDA:
 
         - ``'per_pass'``: ``t = pass + docs_seen_in_first_pass / chunksize``.
           During the first pass ``t`` grows with every chunk; after that it
-          grows by one per pass. This is the behaviour of ghulda 1.x.
+          grows by one per pass. This is the behaviour of ghulda 1.x and 2.0.x.
         - ``'hoffman'``: ``t`` is the number of updates made so far, as in the
           original paper.
     eval_perplexity : {'approx', 'exact'} or None, default='approx'
@@ -243,7 +243,7 @@ class LDA:
     random_state : int, numpy.random.RandomState or None, default=None
         Seed for the random initialisation. Use an int to get the same model
         every time. The same seed and parameters give the same model as
-        ghulda 1.x.
+        ghulda 1.x, and as 2.0.x when it runs with ``dtype=numpy.float64``.
     dtype : {numpy.float64, numpy.float32}, default=numpy.float64
         Floating point type of the model. ``float32`` halves the memory.
     verbose : bool, default=True
@@ -490,7 +490,7 @@ class LDA:
         self._sstats_t = np.ascontiguousarray(sstats.T, dtype=dtype)
         self._elogbeta_t = np.zeros((n_words, k), dtype=dtype)
         self._expelogbeta_t = np.empty((n_words, k), dtype=dtype)
-        # The first E[log beta] is computed without eta (as in 1.x).
+        # The first E[log beta] is computed without eta (as in 1.x and 2.0.x).
         self._refresh_beta(np.zeros(n_words, dtype=dtype))
 
         self._numdocs = 0
@@ -799,9 +799,9 @@ class LDA:
             self._num_updates += n_chunk
         self._n_mstep += 1
 
-        # ghulda 1.x drew rand(n_topics) from the training stream after every
+        # ghulda 1.x and 2.0.x drew rand(n_topics) from the training stream after every
         # update when n_topics > 5. The values are unused, but drawing them keeps
-        # the random stream aligned, so the same seed gives the same model as 1.x.
+        # the random stream aligned, so the same seed gives the same model as 1.x and 2.0.x.
         k = self.alpha_.shape[0]
         if k > 5:
             self._rng.rand(k)

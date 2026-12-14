@@ -1,16 +1,17 @@
 # Design decisions
 
-Each entry records a decision about ghulda 2.0 in the format of an
+Each entry records a decision about ghulda 3.0 in the format of an
 architecture decision record: context, decision, alternatives considered and
 consequences.
 
 All entries were accepted between 2026-12-13 and 2026-12-14, during the work
-on version 2.0.
+on version 3.0. Versions 1.x and 2.0.x, the ones built on gensim, are
+called the earlier versions below.
 
 ## 1. Implement LDA instead of depending on gensim
 
 Context
-:   ghulda 1.x trained its models with gensim. Its multicore trainer
+:   The earlier versions trained their models with gensim. Its multicore trainer
     refuses to learn the document-topic prior: in gensim 4.4.0,
     `LdaMulticore(alpha="auto")` raises `NotImplementedError("auto-tuning alpha
     not implemented in LdaMulticore; use plain LdaModel.")`
@@ -46,8 +47,8 @@ Alternatives
 Consequences
 :   Large corpora can be trained in pieces (`partial_fit`), and
     the priors can be learned with a Newton step after each chunk (Minka, 2000;
-    Huang, 2005). Results of ghulda 1.x models remain comparable, since 1.x used
-    the same algorithm.
+    Huang, 2005). Results of models from the earlier versions remain comparable,
+    since they used the same algorithm.
 
 ## 3. Parallel inference with numba threads, deterministic by construction
 
@@ -70,15 +71,15 @@ Consequences
     test checks. Processes were not used: on Windows each one starts a new
     interpreter and needs its own copy of the data.
 
-## 4. Keep the random stream and learning-rate schedule of ghulda 1.x
+## 4. Keep the random stream and learning-rate schedule of the earlier versions
 
 Context
-:   Users of 1.x have models trained with fixed seeds. The 1.x
-    learning rate counts \(t\) per pass after the first one, which differs from
+:   Users of the earlier versions have models trained with fixed seeds.
+    Their learning rate counts \(t\) per pass after the first one, which differs from
     the schedule in Hoffman et al. (2010), where \(t\) counts every update.
 
 Decision
-:   By default, reproduce the 1.x random stream and schedule
+:   By default, reproduce the random stream and schedule of the earlier versions
     (`schedule='per_pass'`), so the same seed and settings give the same model.
     Offer the schedule of the paper as `schedule='hoffman'`.
 
@@ -93,7 +94,7 @@ Consequences
 
 Context
 :   When eta is learned, it can be stored as a separate value or fed
-    back into the topic parameters (lambda). In ghulda 1.x, models trained with
+    back into the topic parameters (lambda). In the earlier versions, models trained with
     `eta="auto"` came out identical to models with a fixed symmetric eta.
 
 Decision
@@ -101,10 +102,10 @@ Decision
     lambda, so it affects the topics.
 
 Alternatives
-:   Learn eta but keep it out of lambda, as in 1.x.
+:   Learn eta but keep it out of lambda, as the earlier versions did.
 
 Consequences
-:   Models trained with `eta="auto"` differ from those of 1.x.
+:   Models trained with `eta="auto"` differ from those of the earlier versions.
 
 ## 6. Count every window that contains a word
 
@@ -128,7 +129,7 @@ Consequences
 ## 7. c_npmi as the default coherence measure
 
 Context
-:   `c_v` was the usual choice and the default of ghulda 1.x. On the
+:   `c_v` was the usual choice and the default of the earlier versions. On the
     tutorial corpus, random sets of ten words got a higher `c_v` than the model's
     topics, and the author of the measure advised against it in the Palmetto
     issue tracker ([Coherence measures](coherence.md#the-problem-with-c_v)).
@@ -222,7 +223,7 @@ Consequences
 ## 12. Do not exclude spaCy's attribute ruler by default
 
 Context
-:   ghulda 1.x disabled the `attribute_ruler` of spaCy. In English
+:   The earlier versions disabled the `attribute_ruler` of spaCy. In English
     models this component assigns the parts of speech, so every text came out
     empty; in Portuguese models the parts of speech come from the
     `morphologizer`, and the output on the 120 Portuguese texts used during
