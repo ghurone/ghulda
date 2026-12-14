@@ -693,8 +693,8 @@ class LDA:
 
                     # Inference (E-step), parallel over documents.
                     gamma = self._rng.gamma(100.0, 1.0 / 100.0, (b - a, k)).astype(dtype, copy=False)
-                    exp_elogtheta = np.empty_like(gamma)
-                    ctsphi = np.empty(p1 - p0, dtype=dtype)
+                    exp_elogtheta = np.empty(gamma.shape, dtype=np.float64)
+                    ctsphi = np.empty(p1 - p0, dtype=np.float64)
                     K.e_step(indptr, indices, data, gamma, self._expelogbeta_t, self.alpha_,
                              self.iterations, self.gamma_threshold, eps, exp_elogtheta, ctsphi)
 
@@ -758,8 +758,10 @@ class LDA:
         """
         col_sums = self._sstats_t.sum(axis=0, dtype=np.float64) + float(eta.sum(dtype=np.float64))
         row_diff = np.empty(self._sstats_t.shape[0], dtype=np.float64)
+        # Flush float32 subnormals to zero (see the kernel); float64 is left as is.
+        tiny = float(np.finfo(np.float32).tiny) if self._sstats_t.dtype == np.float32 else 0.0
         K.dirichlet_expectation_rows(self._sstats_t, eta, col_sums, self._elogbeta_t,
-                                     self._expelogbeta_t, row_diff)
+                                     self._expelogbeta_t, row_diff, tiny)
         return float(row_diff.sum() / self._sstats_t.size)
 
     def _m_step(self, rho: float, words: np.ndarray, local: np.ndarray, n_chunk: int, extra_pass: bool) -> float:
@@ -785,9 +787,10 @@ class LDA:
             Mean absolute change of ``E[log beta]``.
         """
         # Stretch the chunk to the corpus size (Hoffman et al., 2010, eq. 5 and 9).
+        # Same as sstats *= 1 - rho; sstats[words] += rho * scale * local, in parallel.
         scale = self._numdocs / n_chunk
-        self._sstats_t *= (1.0 - rho)
-        self._sstats_t[words] += (rho * scale) * local
+        cast = self._sstats_t.dtype.type
+        K.blend_sstats(self._sstats_t, words, local, cast(1.0 - rho), cast(rho * scale))
         diff = self._refresh_beta(self.eta_)
 
         if self._learn_eta:

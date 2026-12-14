@@ -1,5 +1,24 @@
 # Changelog
 
+## 3.0.1 (2026-12-14)
+
+### Fixed
+
+- `LDA` with `dtype=np.float32` trained about 5 times slower than with
+  float64, because of subnormal numbers. Inference now computes in float64
+  and stores the topics in float32; see
+  [Implementation notes](../explanation/implementation.md#single-precision).
+  float32 models differ slightly from those of 3.0.0. float64 models are
+  identical.
+
+### Changed
+
+- `Phrases`: `fit` is 1.5 to 4 times faster and `transform` 3.5 to 7 times
+  faster, with the same output. Phrases above the threshold are found once
+  per pass instead of being scored again in every document.
+- `LDA`: the topic update of each chunk runs in parallel threads. The result
+  is identical.
+
 ## 3.0.0 (2026-12-14)
 
 A rewrite of the library with no dependency on gensim. The reasons for the

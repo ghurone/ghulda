@@ -1,7 +1,7 @@
 """GhuLDA: text preprocessing and a multithreaded LDA topic model."""
 
 __author__ = "Erick Ghuron"
-__version__ = "3.0.0"
+__version__ = "3.0.1"
 __email__ = "ghuron@usp.br"
 
 from .coherence import coherence
