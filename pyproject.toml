@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "GhuLDA"
+dynamic = ["version"]
+description = "Text preprocessing and a multithreaded LDA (online variational Bayes)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Erick Ghuron", email = "ghuron@usp.br" }]
+keywords = ["ghu", "lda", "topic-modeling", "nlp"]
+classifiers = [
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "numba>=0.58",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+spacy = ["spacy>=3.7"]
+pandas = ["pandas>=1.5"]
+test = ["pytest>=7"]
+compare = ["gensim>=4.3"]
+docs = ["zensical>=0.1.6,<0.2", "mkdocstrings[python]>=0.26", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/ghurone/ghulda"
+Documentation = "https://ghurone.github.io/ghulda/"
+
+[tool.setuptools]
+packages = ["ghulda"]
+
+[tool.setuptools.package-data]
+ghulda = ["py.typed"]
+
+[tool.setuptools.dynamic]
+version = { attr = "ghulda.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:fewer than 10 updates:RuntimeWarning"]

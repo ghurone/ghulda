@@ -133,3 +133,5 @@ dmypy.json
 .pyre/
 
 .idea/
+# Local benchmarks (not published)
+benchmarks/
