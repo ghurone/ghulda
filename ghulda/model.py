@@ -1204,6 +1204,7 @@ class LDA:
             meta=np.array(json.dumps(meta, ensure_ascii=False)),
             sstats_t=self._sstats_t,
             elogbeta_t=self._elogbeta_t,
+            expelogbeta_t=self._expelogbeta_t,
             alpha=self.alpha_,
             eta=self.eta_,
             rng_keys=rng_state[1],
@@ -1237,10 +1238,12 @@ class LDA:
             model = cls(**params)
             model._sstats_t = np.ascontiguousarray(f["sstats_t"])
             model._elogbeta_t = np.ascontiguousarray(f["elogbeta_t"])
+            # Stored rather than recomputed: np.exp and the exp of the numba
+            # kernels can differ in the last bit on some platforms.
+            model._expelogbeta_t = np.ascontiguousarray(f["expelogbeta_t"])
             model.alpha_ = f["alpha"]
             model.eta_ = f["eta"]
             rng_keys = f["rng_keys"]
-        model._expelogbeta_t = np.exp(model._elogbeta_t)
         model._learn_alpha = meta["learn_alpha"]
         model._learn_eta = meta["learn_eta"]
         model._numdocs = meta["numdocs"]
