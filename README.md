@@ -52,28 +52,26 @@ lda.save("model.npz")
 
 ## Documentation
 
-The documentation is at https://ghurone.github.io/ghulda/. Its pages are in
-[`docs/`](docs/):
+The documentation is at https://ghurone.github.io/ghulda/:
 
-- [Tutorial](docs/tutorial.md): from a text file to interpreted topics
-- How-to guides: [prepare the texts](docs/how-to/prepare-texts.md),
-  [build the vocabulary](docs/how-to/build-vocabulary.md),
-  [train and use a model](docs/how-to/train-model.md),
-  [evaluate a model](docs/how-to/evaluate.md),
-  [search settings](docs/how-to/grid-search.md),
-  [choose parameters](docs/how-to/choose-parameters.md),
-  [troubleshooting](docs/how-to/troubleshooting.md)
-- Explanation: [how LDA works](docs/explanation/how-lda-works.md),
-  [coherence measures](docs/explanation/coherence.md),
-  [design decisions](docs/explanation/design-decisions.md),
-  [implementation notes](docs/explanation/implementation.md)
-- Reference: [glossary](docs/reference/glossary.md),
-  [bibliography](docs/reference/bibliography.md),
-  [changelog](docs/reference/changelog.md); the API reference is generated
-  from the docstrings on the website
+- [Tutorial](https://ghurone.github.io/ghulda/tutorial/): from a text file to interpreted topics
+- How-to guides: [prepare the texts](https://ghurone.github.io/ghulda/how-to/prepare-texts/),
+  [build the vocabulary](https://ghurone.github.io/ghulda/how-to/build-vocabulary/),
+  [train and use a model](https://ghurone.github.io/ghulda/how-to/train-model/),
+  [evaluate a model](https://ghurone.github.io/ghulda/how-to/evaluate/),
+  [search settings](https://ghurone.github.io/ghulda/how-to/grid-search/),
+  [choose parameters](https://ghurone.github.io/ghulda/how-to/choose-parameters/),
+  [troubleshooting](https://ghurone.github.io/ghulda/how-to/troubleshooting/)
+- Explanation: [how LDA works](https://ghurone.github.io/ghulda/explanation/how-lda-works/),
+  [coherence measures](https://ghurone.github.io/ghulda/explanation/coherence/),
+  [design decisions](https://ghurone.github.io/ghulda/explanation/design-decisions/),
+  [implementation notes](https://ghurone.github.io/ghulda/explanation/implementation/)
+- Reference: [API](https://ghurone.github.io/ghulda/reference/lda/), [glossary](https://ghurone.github.io/ghulda/reference/glossary/),
+  [bibliography](https://ghurone.github.io/ghulda/reference/bibliography/),
+  [changelog](https://ghurone.github.io/ghulda/reference/changelog/)
 
-To browse the documentation as a website, with the API reference generated
-from the docstrings, use [Zensical](https://zensical.org):
+The sources of these pages are in `docs/`. To preview the site locally, use
+[Zensical](https://zensical.org):
 
 ```bash
 pip install ".[docs]"

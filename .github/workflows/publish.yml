@@ -1,0 +1,48 @@
+# Publishes ghulda to PyPI when a release is published on GitHub.
+# Uses trusted publishing (OpenID Connect), so no PyPI token is stored here:
+# PyPI accepts the upload because the project lists this repository, this
+# workflow file and the "pypi" environment as a trusted publisher.
+# The release tag must be the version with a "v" in front, e.g. v3.0.0.
+name: Publish to PyPI
+on:
+  release:
+    types:
+      - published
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Check that the tag matches the version
+        run: |
+          version=$(python -c "import ast, pathlib; tree = ast.parse(pathlib.Path('ghulda/__init__.py').read_text()); print(next(n.value.value for n in tree.body if isinstance(n, ast.Assign) and n.targets[0].id == '__version__'))")
+          if [ "v$version" != "${{ github.event.release.tag_name }}" ]; then
+            echo "Tag ${{ github.event.release.tag_name }} does not match version $version"
+            exit 1
+          fi
+      - run: pip install build twine
+      - run: python -m build
+      - run: twine check --strict dist/*
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/GhuLDA/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
