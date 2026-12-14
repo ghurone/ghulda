@@ -52,6 +52,9 @@ extra_javascript = [
 
 [project.theme]
 language = "en"
+# The favicon has heavier lines than the logo, so the triangle survives at 16 px.
+logo = "assets/logo.svg"
+favicon = "assets/favicon.png"
 features = [
   "content.code.copy",
   "navigation.footer",

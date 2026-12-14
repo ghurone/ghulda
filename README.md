@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://ghurone.github.io/ghulda/assets/logo.svg" alt="GhuLDA logo: a triangle with a topic at each corner and a text inside" width="120">
+</p>
+
 # GhuLDA
 
 GhuLDA finds topics in a collection of texts. It trains Latent Dirichlet
